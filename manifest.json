@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:36:18.273Z",
+  "generatedAt": "2026-12-15T14:44:23.301Z",
   "source": "https://framesfield.com",
   "counts": {
     "specs": 109,
@@ -1869,7 +1869,7 @@
       "category": "image",
       "status": "current",
       "deployment": "hybrid",
-      "displayPrice": "$0 local · ~$0.002 / run",
+      "displayPrice": "$0 local · ~$0.0034 / run",
       "license": "BSD-3-Clause / Apache-2.0 (Commercial Safe)",
       "url": "https://framesfield.com/specs/gfpgan-restore"
     },

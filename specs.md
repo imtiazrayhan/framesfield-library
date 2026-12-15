@@ -61,7 +61,7 @@
 | FLUX Control-LoRA Depth & Canny | image | current | hybrid | $0.04 / MP LoRA · $0.05 / MP Pro | Hosted Commercial API · BFL Dev Non-Commercial Local Weights | [Spec](https://framesfield.com/specs/flux-control-lora) |
 | FLUX LoRA Fast Trainer & Inference | image | current | hybrid | $2.00 / train · $0.035 / MP | Hosted Commercial Inference · Portable .safetensors Adapter | [Spec](https://framesfield.com/specs/flux-lora-trainer) |
 | Gemini 2.5 Flash Vision QC Judge | image | current | hosted | ~$0.0001–$0.0003 / QC | Commercial Cloud API (Paid Tier / Vertex AI) | [Spec](https://framesfield.com/specs/gemini-flash-vision-qc) |
-| GFPGAN Face Restoration (Commercial BSD-3) | image | current | hybrid | $0 local · ~$0.002 / run | BSD-3-Clause / Apache-2.0 (Commercial Safe) | [Spec](https://framesfield.com/specs/gfpgan-restore) |
+| GFPGAN Face Restoration (Commercial BSD-3) | image | current | hybrid | $0 local · ~$0.0034 / run | BSD-3-Clause / Apache-2.0 (Commercial Safe) | [Spec](https://framesfield.com/specs/gfpgan-restore) |
 | Google Gemini 2.5 Flash Image | image | legacy | hosted | $0.039 / image | Proprietary API | [Spec](https://framesfield.com/specs/gemini-2-5-flash-image) |
 | Google Gemini 3.1 Flash Image | image | legacy | hosted | $0.067 / 1K · $0.151 / 4K | Proprietary Commercial API | [Spec](https://framesfield.com/specs/gemini-3-1-flash-image) |
 | Google Gemini Nano Banana 3 | image | current | hosted | $0.0336 / 1K · $0.113 / 4K | Proprietary API (Paid Tier Only · Zero-Training Guarantee) | [Spec](https://framesfield.com/specs/gemini-nano-banana-3) |
