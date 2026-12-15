@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15T01:56:59.588Z",
+  "generatedAt": "2026-12-15T14:36:18.273Z",
   "source": "https://framesfield.com",
   "counts": {
-    "specs": 107,
-    "currentSpecs": 85,
+    "specs": 109,
+    "currentSpecs": 87,
     "skills": 110,
     "comfyuiGraphs": 8,
     "workflows": 88,
@@ -1409,7 +1409,7 @@
       "category": "audio",
       "status": "current",
       "deployment": "hosted",
-      "displayPrice": "$0.10 / audio min",
+      "displayPrice": "$0.12 / min direct · $0.10 / min fal.ai",
       "license": "Proprietary Commercial API",
       "url": "https://framesfield.com/specs/elevenlabs-audio-isolation"
     },
@@ -1419,7 +1419,7 @@
       "category": "audio",
       "status": "current",
       "deployment": "hosted",
-      "displayPrice": "$0.60 / min (rounded up)",
+      "displayPrice": "$0.15 / min direct · $0.60 / min fal.ai",
       "license": "Proprietary Commercial API",
       "url": "https://framesfield.com/specs/elevenlabs-music"
     },
@@ -1429,7 +1429,7 @@
       "category": "audio",
       "status": "current",
       "deployment": "hosted",
-      "displayPrice": "$0.008 / audio min (Scribe v2)",
+      "displayPrice": "$0.20 / hr (~$0.0033/min) direct · $0.008/min fal.ai",
       "license": "Proprietary Commercial API",
       "url": "https://framesfield.com/specs/elevenlabs-scribe-stt"
     },
@@ -1439,7 +1439,7 @@
       "category": "audio",
       "status": "current",
       "deployment": "hosted",
-      "displayPrice": "200 cr / clip (40 cr/sec)",
+      "displayPrice": "$0.12 / min API · 200 cr / clip",
       "license": "Proprietary Commercial API",
       "url": "https://framesfield.com/specs/elevenlabs-sfx"
     },
@@ -2039,8 +2039,8 @@
       "category": "image",
       "status": "current",
       "deployment": "hosted",
-      "displayPrice": "$0.03–$0.18 / sprite · $5 min credit",
-      "license": "Commercial Prepaid Credit API & Aseprite Plugin",
+      "displayPrice": "$0.05 Lite · $0.10 Core · $0.18 Pro ($0.03–$0.06 API/MCP)",
+      "license": "Proprietary Commercial API & Plans (No AI Training / No Thin Wrapper)",
       "url": "https://framesfield.com/specs/retro-diffusion"
     },
     {
@@ -2174,6 +2174,16 @@
       "url": "https://framesfield.com/specs/kling-4"
     },
     {
+      "id": "kling-4-5-preview",
+      "name": "Kling 4.5 Preview",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.049 – $0.197 / sec",
+      "license": "Proprietary Commercial API (Preview)",
+      "url": "https://framesfield.com/specs/kling-4-5-preview"
+    },
+    {
       "id": "kling-o1-v2v-edit",
       "name": "Kling O1 Video-to-Video Edit",
       "category": "video",
@@ -2304,6 +2314,16 @@
       "url": "https://framesfield.com/specs/pixverse-v6"
     },
     {
+      "id": "pixverse-v7",
+      "name": "PixVerse V7",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.036 – $0.266 / sec",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/pixverse-v7"
+    },
+    {
       "id": "runway-act-two",
       "name": "Runway Act-Two",
       "category": "video",
@@ -2349,7 +2369,7 @@
       "category": "video",
       "status": "current",
       "deployment": "hosted",
-      "displayPrice": "$0.05 – $0.083 / sec ($3 – $5 / min)",
+      "displayPrice": "$0.05 – $0.083 / sec @ 25 fps ($3 – $5 / min)",
       "license": "Proprietary Commercial API",
       "url": "https://framesfield.com/specs/sync-lipsync-2"
     },

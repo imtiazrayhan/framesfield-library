@@ -1,6 +1,6 @@
 # Audited AI Creative Model Specs & Pricing Ledger
 
-107 audited AI video, image, audio, 3D, CAD & MCP models (85 current, 22 legacy/discontinued) mirrored from [FramesField Specs](https://framesfield.com/specs).
+109 audited AI video, image, audio, 3D, CAD & MCP models (87 current, 22 legacy/discontinued) mirrored from [FramesField Specs](https://framesfield.com/specs).
 
 - Zero-auth JSON API: [https://framesfield.com/api/v1/specs.json](https://framesfield.com/api/v1/specs.json) · [https://framesfield.com/api/v1/pricing.json](https://framesfield.com/api/v1/pricing.json) · [https://framesfield.com/api/v1/licenses.json](https://framesfield.com/api/v1/licenses.json)
 - Historical price tracking: [https://framesfield.com/benchmarks/history](https://framesfield.com/benchmarks/history)
@@ -15,10 +15,10 @@
 | Cartesia Sonic TTS API | audio | current | hosted | $0.04–$0.05 / 1k chars (~$0.04/min) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/cartesia-sonic) |
 | Chatterbox TTS (MIT Open-Weight) | audio | current | hybrid | $0.00 Local (MIT) · $0.025 / 1k chars | MIT (Open-Weight) | [Spec](https://framesfield.com/specs/chatterbox-tts) |
 | Deepgram Aura-2 TTS API | audio | current | hosted | $0.030 / 1k chars (~$0.024/min) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/deepgram-aura-2) |
-| ElevenLabs Audio Isolation | audio | current | hosted | $0.10 / audio min | Proprietary Commercial API | [Spec](https://framesfield.com/specs/elevenlabs-audio-isolation) |
-| ElevenLabs Music API | audio | current | hosted | $0.60 / min (rounded up) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/elevenlabs-music) |
-| ElevenLabs Scribe Speech-to-Text | audio | current | hosted | $0.008 / audio min (Scribe v2) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/elevenlabs-scribe-stt) |
-| ElevenLabs Sound Effects v2 | audio | current | hosted | 200 cr / clip (40 cr/sec) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/elevenlabs-sfx) |
+| ElevenLabs Audio Isolation | audio | current | hosted | $0.12 / min direct · $0.10 / min fal.ai | Proprietary Commercial API | [Spec](https://framesfield.com/specs/elevenlabs-audio-isolation) |
+| ElevenLabs Music API | audio | current | hosted | $0.15 / min direct · $0.60 / min fal.ai | Proprietary Commercial API | [Spec](https://framesfield.com/specs/elevenlabs-music) |
+| ElevenLabs Scribe Speech-to-Text | audio | current | hosted | $0.20 / hr (~$0.0033/min) direct · $0.008/min fal.ai | Proprietary Commercial API | [Spec](https://framesfield.com/specs/elevenlabs-scribe-stt) |
+| ElevenLabs Sound Effects v2 | audio | current | hosted | $0.12 / min API · 200 cr / clip | Proprietary Commercial API | [Spec](https://framesfield.com/specs/elevenlabs-sfx) |
 | ElevenLabs TTS & SFX | audio | current | hosted | $0.08 / 1k chars (~1 min) | Proprietary API | [Spec](https://framesfield.com/specs/elevenlabs-tts) |
 | Kokoro-82M (Open-Weight TTS) | audio | current | hybrid | $0.00 Local · $0.02 / 1k chars API | Apache 2.0 (Open-Weight) | [Spec](https://framesfield.com/specs/kokoro-82m) |
 | Meta SAM Audio (Segment Anything for Audio) | audio | current | hybrid | $0 local · Serverless GPU | Meta Custom SAM License (NOT Apache 2.0 / MIT) | [Spec](https://framesfield.com/specs/meta-sam-audio) |
@@ -78,7 +78,7 @@
 | OpenAI GPT Image 1 | image | discontinued | hosted | $0.011 – $0.167 / img | Proprietary API | [Spec](https://framesfield.com/specs/gpt-image-1) |
 | Recraft V3 | image | legacy | hosted | $0.04 raster · $0.08 SVG | Proprietary API | [Spec](https://framesfield.com/specs/recraft-v3) |
 | Recraft V4.1 | image | current | hosted | $0.035 raster · $0.08 SVG | Proprietary API | [Spec](https://framesfield.com/specs/recraft-v4-1) |
-| Retro Diffusion Pixel Art & Sprite API | image | current | hosted | $0.03–$0.18 / sprite · $5 min credit | Commercial Prepaid Credit API & Aseprite Plugin | [Spec](https://framesfield.com/specs/retro-diffusion) |
+| Retro Diffusion Pixel Art & Sprite API | image | current | hosted | $0.05 Lite · $0.10 Core · $0.18 Pro ($0.03–$0.06 API/MCP) | Proprietary Commercial API & Plans (No AI Training / No Thin Wrapper) | [Spec](https://framesfield.com/specs/retro-diffusion) |
 | Topaz Image Upscale API | image | current | hosted | $0.08 (24MP) – $0.32 (96MP) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/topaz-image-upscale) |
 | Alibaba Wan 2.2 (A14B MoE) | video | current | open-weight | $0.00 (Open-Weight) | Apache 2.0 | [Spec](https://framesfield.com/specs/wan-2-2) |
 | Alibaba Wan VACE 14B Video Editor | video | current | hybrid | $0.08 / sec (720p) · $0 local | Apache-2.0 (Open Weights) · Hosted Serverless API | [Spec](https://framesfield.com/specs/wan-vace-14b) |
@@ -92,6 +92,7 @@
 | Google Veo 3.1 | video | legacy | hosted | $0.40 / sec | Proprietary API | [Spec](https://framesfield.com/specs/veo-3-1) |
 | Kling 2.6 Pro | video | legacy | hosted | $0.14 / sec | Proprietary API | [Spec](https://framesfield.com/specs/kling-2-6) |
 | Kling 4.0 | video | current | hosted | $0.157 – $0.549 / sec | Proprietary API | [Spec](https://framesfield.com/specs/kling-4) |
+| Kling 4.5 Preview | video | current | hosted | $0.049 – $0.197 / sec | Proprietary Commercial API (Preview) | [Spec](https://framesfield.com/specs/kling-4-5-preview) |
 | Kling O1 Video-to-Video Edit | video | current | hosted | $0.168 / sec ($0.84 / 5s) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/kling-o1-v2v-edit) |
 | Lightricks LTX-2 (Open-Weight AV) | video | current | open-weight | $0.00 (Open-Weight AV) | LTX-2 Community License (<$10M Rev) | [Spec](https://framesfield.com/specs/ltx-2) |
 | LTX-2 / LTX-2.3 Video LoRA Trainer | video | current | hybrid | $2.20–$4.80 / 1k steps | Hosted Commercial API · Lightricks Open-Weight License | [Spec](https://framesfield.com/specs/ltx-lora-trainer) |
@@ -105,11 +106,12 @@
 | Pika H3 Flex | video | current | hybrid | $0.01 – $0.08 / sec | Proprietary Hosted API · Open Adapter Weights (inherits MiniMax H3 base license terms) | [Spec](https://framesfield.com/specs/pika-h3-flex) |
 | PixVerse v4.5 API | video | legacy | hosted | $0.04/s (720p) · $0.08/s (1080p) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/pixverse-v4-5) |
 | PixVerse V6 | video | current | hosted | $0.045 – $0.115 / sec | Proprietary Commercial API | [Spec](https://framesfield.com/specs/pixverse-v6) |
+| PixVerse V7 | video | current | hosted | $0.036 – $0.266 / sec | Proprietary Commercial API | [Spec](https://framesfield.com/specs/pixverse-v7) |
 | Runway Act-Two | video | current | hosted | $0.05 / sec ($3.00 / min) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/runway-act-two) |
 | Runway Aleph 2.0 | video | current | hosted | $0.28 / sec ($0.56 min) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/runway-aleph-2) |
 | Runway Gen-4 Turbo | video | current | hosted | $0.05 / sec | Proprietary API | [Spec](https://framesfield.com/specs/runway-gen-4) |
 | Runway Gen-4.5 | video | current | hosted | $0.12 / sec | Proprietary API | [Spec](https://framesfield.com/specs/runway-gen-4-5) |
-| Sync Lipsync 2.0 | video | current | hosted | $0.05 – $0.083 / sec ($3 – $5 / min) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/sync-lipsync-2) |
+| Sync Lipsync 2.0 | video | current | hosted | $0.05 – $0.083 / sec @ 25 fps ($3 – $5 / min) | Proprietary Commercial API | [Spec](https://framesfield.com/specs/sync-lipsync-2) |
 | Tencent HunyuanVideo 1.5 | video | current | open-weight | $0.00 (Open-Weight · $0.075/s API) | Tencent Hunyuan Community License | [Spec](https://framesfield.com/specs/hunyuan-video-1-5) |
 | Topaz Video Upscale API | video | current | hosted | $0.01 – $0.08 / sec (2× at 60fps) | Proprietary Commercial API & Desktop Subscription | [Spec](https://framesfield.com/specs/topaz-video-upscale) |
 | Vidu Q2 API | video | legacy | hosted | $0.05 – $0.10 / sec | Proprietary Commercial API | [Spec](https://framesfield.com/specs/vidu-q2) |

@@ -24,12 +24,12 @@ npx -y -p framesfield-mcp framesfield compare kling-4 runway-gen-4-5
 | --- | ---: | --- |
 | [Skills, Prompts & MCP Configs](skills.md) | 110 | Raw `SKILL.md`, subagents, prompt frameworks & ComfyUI JSONs in [`skills/`](skills/) |
 | [ComfyUI API Graphs](comfyui/README.md) | 8 | Verified local open-weight ComfyUI API JSON workflows in [`comfyui/`](comfyui/) |
-| [Audited Model Specs](specs.md) | 107 | Verified API rate cards, resolution limits & commercial rights (85 active) |
+| [Audited Model Specs](specs.md) | 109 | Verified API rate cards, resolution limits & commercial rights (87 active) |
 | [Step-by-Step Workflows](workflows.md) | 88 | Reproducible studio pipelines with real dollar budgets |
 | [Pillar Field Guides](guides.md) | 55 | Deep-dive cinematography, local GPU, pricing & licensing handbooks |
 | [Browser-Local Studio Tools](tools.md) | 13 | Zero-upload calculators for video budgets, VRAM, 300 DPI, FFmpeg & licensing |
 
-**373 items**, every entry linking back to its canonical reference on [FramesField.com](https://framesfield.com).
+**375 items**, every entry linking back to its canonical reference on [FramesField.com](https://framesfield.com).
 
 ## Popular Starting Points on FramesField
 
