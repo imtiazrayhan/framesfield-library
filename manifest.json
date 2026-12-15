@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:52:02.108Z",
+  "generatedAt": "2026-12-15T01:56:59.588Z",
   "source": "https://framesfield.com",
   "counts": {
     "specs": 107,
@@ -7,7 +7,7 @@
     "skills": 110,
     "comfyuiGraphs": 8,
     "workflows": 88,
-    "guides": 54,
+    "guides": 55,
     "tools": 13
   },
   "skills": [
@@ -3240,6 +3240,12 @@
       "title": "Programmatic AI Video and Ad Automation",
       "category": "Pipeline Economics",
       "url": "https://framesfield.com/guides/programmatic-ai-video-and-dynamic-ad-automation-guide"
+    },
+    {
+      "slug": "ai-media-api-pricing-and-licensing-index",
+      "title": "State of AI Video, Image & Audio Pricing (Q4 2026): 107 Models Audited",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/ai-media-api-pricing-and-licensing-index"
     },
     {
       "slug": "local-open-weight-creative-ai-studio-playbook-2026-guide",

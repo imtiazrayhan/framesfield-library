@@ -1,6 +1,6 @@
 # Pillar Field Guides
 
-54 long-form engineering, cinematography, pricing, and licensing handbooks mirrored from [FramesField Guides](https://framesfield.com/guides).
+55 long-form engineering, cinematography, pricing, and licensing handbooks mirrored from [FramesField Guides](https://framesfield.com/guides).
 
 | Guide | Category | Level | Read Time | Canonical Page |
 | --- | --- | --- | --- | --- |
@@ -55,6 +55,7 @@
 | AI Virtual Try-On & Fashion E-Commerce Catalog Guide (SKU Math, Fidelity & QA) | Pipeline Economics | Intermediate | 14 min read | [Read](https://framesfield.com/guides/ai-virtual-try-on-and-fashion-ecommerce-catalog-guide) |
 | Automated AI Media QC Gates, VLM Judges & Batch Filtering Guide | Pipeline Economics | Intermediate | 16 min read | [Read](https://framesfield.com/guides/automated-ai-media-qc-gates-vlm-judges-and-batch-filtering-guide) |
 | Programmatic AI Video and Ad Automation | Pipeline Economics | Intermediate | 15 min read | [Read](https://framesfield.com/guides/programmatic-ai-video-and-dynamic-ad-automation-guide) |
+| State of AI Video, Image & Audio Pricing (Q4 2026): 107 Models Audited | Pipeline Economics | All Levels | 14 min read | [Read](https://framesfield.com/guides/ai-media-api-pricing-and-licensing-index) |
 | The Local Open-Weight Creative AI Studio Playbook (8 GB–24 GB VRAM · Dec 2026) | Pipeline Economics | Intermediate | 16 min read | [Read](https://framesfield.com/guides/local-open-weight-creative-ai-studio-playbook-2026-guide) |
 | Vertical AI Video Systems: Reels, Shorts & TikTok Batch Workflows | Pipeline Economics | All Levels | 13 min read | [Read](https://framesfield.com/guides/short-form-ai-video-production-system) |
 | Zero-Subscription Local AI Music & Voice Studio Guide (ACE-Step 1.5 & Qwen3-TTS) | Pipeline Economics | Intermediate | 16 min read | [Read](https://framesfield.com/guides/local-open-weight-music-and-voice-studio-ace-step-and-qwen3-tts-guide) |
