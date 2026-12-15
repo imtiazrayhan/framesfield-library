@@ -1,0 +1,3343 @@
+{
+  "generatedAt": "2026-12-15T01:52:02.108Z",
+  "source": "https://framesfield.com",
+  "counts": {
+    "specs": 107,
+    "currentSpecs": 85,
+    "skills": 110,
+    "comfyuiGraphs": 8,
+    "workflows": 88,
+    "guides": 54,
+    "tools": 13
+  },
+  "skills": [
+    {
+      "slug": "comfyui-ace-music-v1-flash-8gb-int8-graph",
+      "name": "ComfyUI ACE Music v1 Flash 8GB INT8 Graph (48 kHz + ABC Score)",
+      "assetType": "ComfyUI JSON",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI (Dec 11, 2026+ build) / ACE Music v1 Flash INT8 (8 GB+ VRAM)",
+      "filename": "ace-music-v1-flash-8gb-int8.api.json",
+      "file": "skills/comfyui-ace-music-v1-flash-8gb-int8-graph.json",
+      "comfyFile": "comfyui/comfyui-ace-music-v1-flash-8gb-int8-graph.api.json",
+      "url": "https://framesfield.com/skills/comfyui-ace-music-v1-flash-8gb-int8-graph",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-ace-music-v1-flash-8gb-int8-graph"
+    },
+    {
+      "slug": "comfyui-flux-upscale-and-inpaint-graph",
+      "name": "ComfyUI FLUX High-Res 4x Upscale Graph",
+      "assetType": "ComfyUI JSON",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI / 4x-UltraSharp / Print 300 DPI",
+      "filename": "flux-4x-upscale-print.api.json",
+      "file": "skills/comfyui-flux-upscale-and-inpaint-graph.json",
+      "comfyFile": "comfyui/comfyui-flux-upscale-and-inpaint-graph.api.json",
+      "url": "https://framesfield.com/skills/comfyui-flux-upscale-and-inpaint-graph",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-flux-upscale-and-inpaint-graph"
+    },
+    {
+      "slug": "comfyui-flux-kontext-keyframe-graph",
+      "name": "ComfyUI FLUX.1 Kontext / Dev Keyframe Batch Graph",
+      "assetType": "ComfyUI JSON",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI / FLUX FP8",
+      "filename": "comfyui-flux-keyframes.api.json",
+      "file": "skills/comfyui-flux-kontext-keyframe-graph.json",
+      "comfyFile": "comfyui/comfyui-flux-kontext-keyframe-graph.api.json",
+      "url": "https://framesfield.com/skills/comfyui-flux-kontext-keyframe-graph",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-flux-kontext-keyframe-graph"
+    },
+    {
+      "slug": "comfyui-flux-schnell-apache-4step-graph",
+      "name": "ComfyUI FLUX.1 Schnell 4-Step Commercial Graph",
+      "assetType": "ComfyUI JSON",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI / FLUX.1 Schnell (Apache 2.0)",
+      "filename": "flux-schnell-4step-apache.api.json",
+      "file": "skills/comfyui-flux-schnell-apache-4step-graph.json",
+      "comfyFile": "comfyui/comfyui-flux-schnell-apache-4step-graph.api.json",
+      "url": "https://framesfield.com/skills/comfyui-flux-schnell-apache-4step-graph",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-flux-schnell-apache-4step-graph"
+    },
+    {
+      "slug": "comfyui-ideogram-4-6-dev-fp8-typography-graph",
+      "name": "ComfyUI Ideogram 4.6 Dev FP8 Typography Graph (24GB)",
+      "assetType": "ComfyUI JSON",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI v0.48+ / Ideogram 4.6 Dev FP8 (24GB VRAM)",
+      "filename": "ideogram-4-6-dev-fp8-poster.api.json",
+      "file": "skills/comfyui-ideogram-4-6-dev-fp8-typography-graph.json",
+      "comfyFile": "comfyui/comfyui-ideogram-4-6-dev-fp8-typography-graph.api.json",
+      "url": "https://framesfield.com/skills/comfyui-ideogram-4-6-dev-fp8-typography-graph",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-ideogram-4-6-dev-fp8-typography-graph"
+    },
+    {
+      "slug": "comfyui-ltx2-audio-video-graph",
+      "name": "ComfyUI Lightricks LTX-2 I2V Video Graph",
+      "assetType": "ComfyUI JSON",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI / Lightricks LTX-2",
+      "filename": "ltx2-i2v-workflow.api.json",
+      "file": "skills/comfyui-ltx2-audio-video-graph.json",
+      "comfyFile": "comfyui/comfyui-ltx2-audio-video-graph.api.json",
+      "url": "https://framesfield.com/skills/comfyui-ltx2-audio-video-graph",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-ltx2-audio-video-graph"
+    },
+    {
+      "slug": "comfyui-character-turnaround",
+      "name": "ComfyUI Wan 2.2 Dual-Expert I2V Graph",
+      "assetType": "ComfyUI JSON",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI",
+      "filename": "wan22-dual-expert-i2v.api.json",
+      "file": "skills/comfyui-character-turnaround.json",
+      "comfyFile": "comfyui/comfyui-character-turnaround.api.json",
+      "url": "https://framesfield.com/skills/comfyui-character-turnaround",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-character-turnaround"
+    },
+    {
+      "slug": "comfyui-wan-2-2-i2v-apache-graph",
+      "name": "ComfyUI Wan 2.2 I2V 121-Frame Apache 2.0 Graph",
+      "assetType": "ComfyUI JSON",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI / Alibaba Wan 2.2 I2V (Apache 2.0)",
+      "filename": "wan22-i2v-121f-apache.api.json",
+      "file": "skills/comfyui-wan-2-2-i2v-apache-graph.json",
+      "comfyFile": "comfyui/comfyui-wan-2-2-i2v-apache-graph.api.json",
+      "url": "https://framesfield.com/skills/comfyui-wan-2-2-i2v-apache-graph",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-wan-2-2-i2v-apache-graph"
+    },
+    {
+      "slug": "ableton-live-mcp-remote-script-setup",
+      "name": "Ableton Live MCP Server Setup (Remote Script Port 9877)",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Ableton Live 11 & 12 (MIT ahujasid/ableton-mcp · Port 9877)",
+      "filename": "ableton-mcp.json",
+      "file": "skills/ableton-live-mcp-remote-script-setup.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ableton-live-mcp-remote-script-setup",
+      "rawUrl": "https://framesfield.com/raw/skills/ableton-live-mcp-remote-script-setup"
+    },
+    {
+      "slug": "blender-mcp-3d-scene-setup",
+      "name": "Blender 3D MCP Scene and Camera Server",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Blender 3D",
+      "filename": "blender-mcp.json",
+      "file": "skills/blender-mcp-3d-scene-setup.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/blender-mcp-3d-scene-setup",
+      "rawUrl": "https://framesfield.com/raw/skills/blender-mcp-3d-scene-setup"
+    },
+    {
+      "slug": "comfyui-mit-mcp-localhost-8188-setup",
+      "name": "ComfyUI MIT MCP Server Setup (Localhost Port 8188)",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Local ComfyUI Port 8188 (MIT @miller-joe/comfyui-mcp)",
+      "filename": "comfyui-mcp.json",
+      "file": "skills/comfyui-mit-mcp-localhost-8188-setup.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/comfyui-mit-mcp-localhost-8188-setup",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-mit-mcp-localhost-8188-setup"
+    },
+    {
+      "slug": "davinci-resolve-studio-mcp-server-setup",
+      "name": "DaVinci Resolve Studio MCP Server Setup (RESOLVE_SCRIPT_API)",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "DaVinci Resolve Studio 19.1+ / 20 (MIT samuelgursky/davinci-resolve-mcp)",
+      "filename": "davinci-resolve-mcp.json",
+      "file": "skills/davinci-resolve-studio-mcp-server-setup.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/davinci-resolve-studio-mcp-server-setup",
+      "rawUrl": "https://framesfield.com/raw/skills/davinci-resolve-studio-mcp-server-setup"
+    },
+    {
+      "slug": "elevenlabs-mcp-voice-sfx-setup",
+      "name": "ElevenLabs Official MCP Voice and SFX Setup",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "ElevenLabs",
+      "filename": "elevenlabs-mcp.json",
+      "file": "skills/elevenlabs-mcp-voice-sfx-setup.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/elevenlabs-mcp-voice-sfx-setup",
+      "rawUrl": "https://framesfield.com/raw/skills/elevenlabs-mcp-voice-sfx-setup"
+    },
+    {
+      "slug": "figma-mcp-design-sync",
+      "name": "Figma Dev Mode MCP Token & Frame Inspector",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Figma",
+      "filename": "figma-mcp.json",
+      "file": "skills/figma-mcp-design-sync.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/figma-mcp-design-sync",
+      "rawUrl": "https://framesfield.com/raw/skills/figma-mcp-design-sync"
+    },
+    {
+      "slug": "playwright-visual-qa-mcp-setup",
+      "name": "Playwright Official Visual QA MCP Server",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Playwright Browser Automation",
+      "filename": "playwright-mcp.json",
+      "file": "skills/playwright-visual-qa-mcp-setup.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/playwright-visual-qa-mcp-setup",
+      "rawUrl": "https://framesfield.com/raw/skills/playwright-visual-qa-mcp-setup"
+    },
+    {
+      "slug": "replicate-media-mcp-setup",
+      "name": "Replicate Official Media Model MCP Server",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Replicate (Multi-Model Media API)",
+      "filename": "replicate-mcp.json",
+      "file": "skills/replicate-media-mcp-setup.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/replicate-media-mcp-setup",
+      "rawUrl": "https://framesfield.com/raw/skills/replicate-media-mcp-setup"
+    },
+    {
+      "slug": "unreal-engine-5-mcp-tcp-55557-setup",
+      "name": "Unreal Engine 5.9 Native MCP & UE 5.5–5.8 TCP 55557 Setup",
+      "assetType": "MCP Server",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Unreal Engine 5.9 Built-In Unreal MCP & UE 5.5–5.8 (MIT TCP 55557)",
+      "filename": "unreal-mcp.json",
+      "file": "skills/unreal-engine-5-mcp-tcp-55557-setup.json",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/unreal-engine-5-mcp-tcp-55557-setup",
+      "rawUrl": "https://framesfield.com/raw/skills/unreal-engine-5-mcp-tcp-55557-setup"
+    },
+    {
+      "slug": "product-commercial-storyboard-prompt",
+      "name": "15-Second Product Commercial Storyboard & Beat Compiler",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Runway Gen-4 Turbo / Runway Gen-4.5 / FLUX 3",
+      "filename": "product-storyboard-compiler.md",
+      "file": "skills/product-commercial-storyboard-prompt.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/product-commercial-storyboard-prompt",
+      "rawUrl": "https://framesfield.com/raw/skills/product-commercial-storyboard-prompt"
+    },
+    {
+      "slug": "character-turnaround-prompt-pack",
+      "name": "3-View Character Sheet & Star-Branch Angle Prompt Pack",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "FLUX 3 / Google Nano Banana 3",
+      "filename": "character-turnaround-prompt-pack.md",
+      "file": "skills/character-turnaround-prompt-pack.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/character-turnaround-prompt-pack",
+      "rawUrl": "https://framesfield.com/raw/skills/character-turnaround-prompt-pack"
+    },
+    {
+      "slug": "thirty-second-voiceover-script-builder",
+      "name": "30-Second Voiceover Script Builder (75 Words, Written to Be Spoken)",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "ElevenLabs / Deepgram Aura-2 / Cartesia Sonic / any text-to-speech tool",
+      "filename": "voiceover-script-prompt.md",
+      "file": "skills/thirty-second-voiceover-script-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/thirty-second-voiceover-script-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/thirty-second-voiceover-script-builder"
+    },
+    {
+      "slug": "3dgs-capture-plan-and-virtual-camera-shot-builder",
+      "name": "3DGS Capture Plan & Virtual Camera Shot Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "LichtFeld Studio (GPLv3) · Jawset Postshot · PlayCanvas splat-transform · Runway Aleph 2.0",
+      "filename": "3dgs-capture-shot-builder.md",
+      "file": "skills/3dgs-capture-plan-and-virtual-camera-shot-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/3dgs-capture-plan-and-virtual-camera-shot-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/3dgs-capture-plan-and-virtual-camera-shot-builder"
+    },
+    {
+      "slug": "ace-music-v1-flash-abc-score-prompt-builder",
+      "name": "ACE Music v1 Flash Prompt & ABC Score Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "ACE Music v1 Flash (Local 8GB GPU / Apple MLX / ComfyUI)",
+      "filename": "ace-music-v1-flash-prompt.md",
+      "file": "skills/ace-music-v1-flash-abc-score-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ace-music-v1-flash-abc-score-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/ace-music-v1-flash-abc-score-prompt-builder"
+    },
+    {
+      "slug": "ace-step-1-5-song-structure-and-qwen3-voice-design-builder",
+      "name": "ACE-Step 1.5 Song Structure & Qwen3 VoiceDesign Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "ACE-Step 1.5 (MIT) · Alibaba Qwen3-TTS 1.7B (Apache 2.0) · BS-Roformer · FFmpeg",
+      "filename": "ace-step-qwen3-voice-builder.md",
+      "file": "skills/ace-step-1-5-song-structure-and-qwen3-voice-design-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ace-step-1-5-song-structure-and-qwen3-voice-design-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/ace-step-1-5-song-structure-and-qwen3-voice-design-builder"
+    },
+    {
+      "slug": "ai-mocap-shoot-plan-and-blender-retarget-brief-builder",
+      "name": "AI MoCap Shoot Plan & Blender UniRig Retarget Brief Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Plask Motion · VAST AI UniRig (MIT) · TRELLIS 3D · Blender 4.x/5.x · FFmpeg",
+      "filename": "ai-mocap-unirig-brief-builder.md",
+      "file": "skills/ai-mocap-shoot-plan-and-blender-retarget-brief-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ai-mocap-shoot-plan-and-blender-retarget-brief-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/ai-mocap-shoot-plan-and-blender-retarget-brief-builder"
+    },
+    {
+      "slug": "archival-restoration-and-aces-color-prep-prompt-builder",
+      "name": "Archival Restoration & ACES Color Prep Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "FFmpeg bwdif / ProRes 422 HQ · DaVinci Resolve ACEScct · GFPGAN v1.4 · Topaz Video",
+      "filename": "archival-aces-prep-prompt-builder.md",
+      "file": "skills/archival-restoration-and-aces-color-prep-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/archival-restoration-and-aces-color-prep-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/archival-restoration-and-aces-color-prep-prompt-builder"
+    },
+    {
+      "slug": "book-cover-and-editorial-illustration-prompt-builder",
+      "name": "Book Cover & Editorial Illustration Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "FLUX 3 / Recraft V4.1 / Ideogram 4.6 / Midjourney V9",
+      "filename": "book-cover-prompt-builder.md",
+      "file": "skills/book-cover-and-editorial-illustration-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/book-cover-and-editorial-illustration-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/book-cover-and-editorial-illustration-prompt-builder"
+    },
+    {
+      "slug": "comic-strip-and-storyboard-panel-prompt-builder",
+      "name": "Comic Strip & Storyboard Panel Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "FLUX 3 (Multi-Ref) / Midjourney V9 / Recraft V4.1",
+      "filename": "comic-panel-prompt-builder.md",
+      "file": "skills/comic-strip-and-storyboard-panel-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/comic-strip-and-storyboard-panel-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/comic-strip-and-storyboard-panel-prompt-builder"
+    },
+    {
+      "slug": "commercial-music-brief-and-stem-prompt-builder",
+      "name": "Commercial Music Brief & Stem Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "ElevenLabs Music API / Suno v6 Pro / Stable Audio Open",
+      "filename": "commercial-music-brief-builder.md",
+      "file": "skills/commercial-music-brief-and-stem-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/commercial-music-brief-and-stem-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/commercial-music-brief-and-stem-prompt-builder"
+    },
+    {
+      "slug": "corporate-headshot-and-team-portrait-prompt-builder",
+      "name": "Corporate Headshot & Team Portrait Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "FLUX 3 / Nano Banana 3 / Ideogram 4.6",
+      "filename": "corporate-headshot-builder.md",
+      "file": "skills/corporate-headshot-and-team-portrait-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/corporate-headshot-and-team-portrait-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/corporate-headshot-and-team-portrait-prompt-builder"
+    },
+    {
+      "slug": "cinema-camera-prompt-framework",
+      "name": "Deterministic Cinema Camera & Lighting Prompt Schema",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Gemini Omni Flash / Kling 4.0 / Runway",
+      "filename": "cinema-prompt-compiler.md",
+      "file": "skills/cinema-camera-prompt-framework.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/cinema-camera-prompt-framework",
+      "rawUrl": "https://framesfield.com/raw/skills/cinema-camera-prompt-framework"
+    },
+    {
+      "slug": "faceless-explainer-and-documentary-script-builder",
+      "name": "Faceless Explainer & Documentary Script-to-Shotlist Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "ChatGPT / Claude / FLUX 3 / Runway Gen-4 / Kokoro-82M",
+      "filename": "documentary-script-builder.md",
+      "file": "skills/faceless-explainer-and-documentary-script-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/faceless-explainer-and-documentary-script-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/faceless-explainer-and-documentary-script-builder"
+    },
+    {
+      "slug": "first-image-prompt-builder",
+      "name": "First Image Prompt Builder (Five Plain Questions)",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "ChatGPT / Gemini / Midjourney V9 / Ideogram",
+      "filename": "first-image-prompt.md",
+      "file": "skills/first-image-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/first-image-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/first-image-prompt-builder"
+    },
+    {
+      "slug": "fix-my-prompt-rewriter",
+      "name": "Fix My Prompt: Rewriter for Prompts That Did Not Work",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Any image or video generator",
+      "filename": "fix-my-prompt.md",
+      "file": "skills/fix-my-prompt-rewriter.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/fix-my-prompt-rewriter",
+      "rawUrl": "https://framesfield.com/raw/skills/fix-my-prompt-rewriter"
+    },
+    {
+      "slug": "flux-3-1-video-multimodal-ref-prompt-builder",
+      "name": "FLUX 3.1 Video Multi-Reference Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Black Forest Labs FLUX 3.1 Video (Ref2V / I2V / T2V)",
+      "filename": "flux-3-1-video-prompt.md",
+      "file": "skills/flux-3-1-video-multimodal-ref-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/flux-3-1-video-multimodal-ref-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/flux-3-1-video-multimodal-ref-prompt-builder"
+    },
+    {
+      "slug": "flux-lora-dataset-captioning-and-training-prompt-builder",
+      "name": "FLUX LoRA Dataset Captioning & Training Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "FLUX LoRA Fast Trainer / fal-ai/flux-lora / Local ComfyUI",
+      "filename": "flux-lora-caption-prompt-builder.md",
+      "file": "skills/flux-lora-dataset-captioning-and-training-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/flux-lora-dataset-captioning-and-training-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/flux-lora-dataset-captioning-and-training-prompt-builder"
+    },
+    {
+      "slug": "greybox-controlnet-depth-and-canny-prompt-builder",
+      "name": "Greybox ControlNet Depth & Canny Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "FLUX Control-LoRA Depth / Canny · FLUX.1 Pro Depth / Canny · Wan VACE 14B",
+      "filename": "greybox-controlnet-prompt-builder.md",
+      "file": "skills/greybox-controlnet-depth-and-canny-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/greybox-controlnet-depth-and-canny-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/greybox-controlnet-depth-and-canny-prompt-builder"
+    },
+    {
+      "slug": "image-to-video-motion-prompt-builder",
+      "name": "Image-to-Video Motion Prompt Builder (One Move, One Action)",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Runway Gen-4 Turbo / Kling 4.0 / Gemini Omni Flash",
+      "filename": "motion-prompt.md",
+      "file": "skills/image-to-video-motion-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/image-to-video-motion-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/image-to-video-motion-prompt-builder"
+    },
+    {
+      "slug": "thumbnail-and-brand-typography-prompt",
+      "name": "Legible Thumbnail & Brand Typography Prompt Blueprint",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Ideogram 4.6 / Recraft V4.1 / GPT-Image-2.6",
+      "filename": "thumbnail-typography-blueprint.md",
+      "file": "skills/thumbnail-and-brand-typography-prompt.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/thumbnail-and-brand-typography-prompt",
+      "rawUrl": "https://framesfield.com/raw/skills/thumbnail-and-brand-typography-prompt"
+    },
+    {
+      "slug": "midjourney-v9-thinking-4k-prompt-builder",
+      "name": "Midjourney V9 Thinking Mode, Directional Tile & 4K Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Midjourney V9 (Web Live Preview & Discord)",
+      "filename": "midjourney-v9-prompt-builder.md",
+      "file": "skills/midjourney-v9-thinking-4k-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/midjourney-v9-thinking-4k-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/midjourney-v9-thinking-4k-prompt-builder"
+    },
+    {
+      "slug": "multilingual-ad-localization-script-prompt",
+      "name": "Multilingual Ad Localization Script Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "ElevenLabs TTS / Deepgram Aura-2 / Cartesia Sonic / Gemini Omni Flash",
+      "filename": "multilingual-localization-builder.md",
+      "file": "skills/multilingual-ad-localization-script-prompt.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/multilingual-ad-localization-script-prompt",
+      "rawUrl": "https://framesfield.com/raw/skills/multilingual-ad-localization-script-prompt"
+    },
+    {
+      "slug": "parametric-code-cad-tolerance-and-3d-print-spec-builder",
+      "name": "Parametric Code-CAD Tolerance & 3D Print Spec Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "build123d (Apache 2.0 OCCT) · Zoo.dev KCL · PrusaSlicer / Bambu Studio",
+      "filename": "code-cad-tolerance-spec-builder.md",
+      "file": "skills/parametric-code-cad-tolerance-and-3d-print-spec-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/parametric-code-cad-tolerance-and-3d-print-spec-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/parametric-code-cad-tolerance-and-3d-print-spec-builder"
+    },
+    {
+      "slug": "pbr-material-and-2d-sprite-prompt-builder",
+      "name": "PBR Material & 2D Pixel Sprite Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "PATINA PBR API (fal-ai/patina/material) / Retro Diffusion / Blender / Unreal / Godot",
+      "filename": "pbr-and-sprite-prompt-builder.md",
+      "file": "skills/pbr-material-and-2d-sprite-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/pbr-material-and-2d-sprite-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/pbr-material-and-2d-sprite-prompt-builder"
+    },
+    {
+      "slug": "photo-edit-instruction-builder",
+      "name": "Photo Edit Instruction Builder (Change One Thing, Keep the Rest)",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Gemini app (Nano Banana 3) / ChatGPT / FLUX 3",
+      "filename": "photo-edit-instruction.md",
+      "file": "skills/photo-edit-instruction-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/photo-edit-instruction-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/photo-edit-instruction-builder"
+    },
+    {
+      "slug": "podcast-and-audiobook-script-pacing-prompt-builder",
+      "name": "Podcast & Audiobook Script Pacing Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Claude / ChatGPT / Gemini -> Kokoro 82M / Chatterbox TTS / ElevenLabs",
+      "filename": "podcast-audiobook-pacing-builder.md",
+      "file": "skills/podcast-and-audiobook-script-pacing-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/podcast-and-audiobook-script-pacing-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/podcast-and-audiobook-script-pacing-prompt-builder"
+    },
+    {
+      "slug": "product-photo-prompt-builder",
+      "name": "Product Photo Prompt Builder (Surface, Light, Angle, Space)",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Gemini app (Nano Banana 3) / ChatGPT / FLUX 3",
+      "filename": "product-photo-prompt.md",
+      "file": "skills/product-photo-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/product-photo-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/product-photo-prompt-builder"
+    },
+    {
+      "slug": "sam-audio-and-bs-roformer-audio-surgery-brief-builder",
+      "name": "SAM Audio & BS-Roformer Audio Surgery Brief Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Meta SAM Audio · BS-Roformer (python-audio-separator) · FFmpeg · Mirelo SFX 2.0",
+      "filename": "sam-audio-bs-roformer-builder.md",
+      "file": "skills/sam-audio-and-bs-roformer-audio-surgery-brief-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/sam-audio-and-bs-roformer-audio-surgery-brief-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/sam-audio-and-bs-roformer-audio-surgery-brief-builder"
+    },
+    {
+      "slug": "stylized-animation-and-stop-motion-bible-builder",
+      "name": "Stylized Animation & Stop-Motion Bible Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Recraft V4.1 / FLUX 3 / Runway Gen-4 / Vidu Q4",
+      "filename": "stylized-animation-bible.md",
+      "file": "skills/stylized-animation-and-stop-motion-bible-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/stylized-animation-and-stop-motion-bible-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/stylized-animation-and-stop-motion-bible-builder"
+    },
+    {
+      "slug": "v2v-object-removal-and-subject-swap-prompt-builder",
+      "name": "V2V Object Removal & Subject Swap Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Alibaba Wan VACE 14B / Kling O1 V2V Edit / Runway Aleph 2.0",
+      "filename": "v2v-edit-prompt-builder.md",
+      "file": "skills/v2v-object-removal-and-subject-swap-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/v2v-object-removal-and-subject-swap-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/v2v-object-removal-and-subject-swap-prompt-builder"
+    },
+    {
+      "slug": "video-lora-motion-and-character-caption-prompt-builder",
+      "name": "Video LoRA Motion & Character Caption Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Wan Video LoRA Trainer / musubi-tuner (Wan 2.2) / LTX-2.3 Video LoRA",
+      "filename": "video-lora-caption-prompt-builder.md",
+      "file": "skills/video-lora-motion-and-character-caption-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/video-lora-motion-and-character-caption-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/video-lora-motion-and-character-caption-prompt-builder"
+    },
+    {
+      "slug": "video-to-audio-foley-cue-sheet-prompt-builder",
+      "name": "Video-to-Audio Foley Cue Sheet Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Mirelo SFX 2.0 / ElevenLabs SFX v2 / MMAudio V2 (Temp) / FFmpeg 4-Bus Mix",
+      "filename": "v2a-foley-cue-sheet-prompt-builder.md",
+      "file": "skills/video-to-audio-foley-cue-sheet-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/video-to-audio-foley-cue-sheet-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/video-to-audio-foley-cue-sheet-prompt-builder"
+    },
+    {
+      "slug": "video-pbr-relighting-and-sam3-vfx-brief-builder",
+      "name": "Video-to-PBR Relighting & SAM 3.1 VFX Brief Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Beeble SwitchLight 3.0 · Meta SAM 3.1 · Meta SAM 2 · Wan VACE 14B · Blender / Nuke",
+      "filename": "video-pbr-sam3-vfx-builder.md",
+      "file": "skills/video-pbr-relighting-and-sam3-vfx-brief-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/video-pbr-relighting-and-sam3-vfx-brief-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/video-pbr-relighting-and-sam3-vfx-brief-builder"
+    },
+    {
+      "slug": "virtual-staging-and-interior-relighting-prompt-builder",
+      "name": "Virtual Staging & Interior Relighting Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "FLUX 3 / IC-Light V2 / Seedream 5.5 / Nano Banana 3",
+      "filename": "virtual-staging-prompt-builder.md",
+      "file": "skills/virtual-staging-and-interior-relighting-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/virtual-staging-and-interior-relighting-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/virtual-staging-and-interior-relighting-prompt-builder"
+    },
+    {
+      "slug": "vlm-visual-qc-rubric-and-json-judge-prompt-builder",
+      "name": "VLM Visual QC Rubric & JSON Judge Prompt Builder",
+      "assetType": "Prompt Framework",
+      "codeLevel": "No Code (Copy-Paste in Any Chat)",
+      "targetTool": "Gemini 2.5 Flash Vision / GPT-4o mini Structured Outputs / Batch Media Pipelines",
+      "filename": "vlm-qc-rubric-prompt-builder.md",
+      "file": "skills/vlm-visual-qc-rubric-and-json-judge-prompt-builder.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/vlm-visual-qc-rubric-and-json-judge-prompt-builder",
+      "rawUrl": "https://framesfield.com/raw/skills/vlm-visual-qc-rubric-and-json-judge-prompt-builder"
+    },
+    {
+      "slug": "beeble-exr-grain-restore-and-sam3-matte-prep-skill",
+      "name": "Beeble EXR Grain Restore & SAM 3.1 Matte Prep Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "FFmpeg 7–9 · Beeble SwitchLight 3.0 · Meta SAM 3.1 · Meta SAM 2 · Wan VACE 14B",
+      "filename": "SKILL.md",
+      "file": "skills/beeble-exr-grain-restore-and-sam3-matte-prep-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/beeble-exr-grain-restore-and-sam3-matte-prep-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/beeble-exr-grain-restore-and-sam3-matte-prep-skill"
+    },
+    {
+      "slug": "blender-mocap-dejitter-ik-floor-lock-and-unirig-prep-skill",
+      "name": "Blender MoCap De-Jitter, IK Floor Lock & UniRig Prep Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "VAST AI UniRig (MIT) · Plask Motion · Blender 4.x/5.x Python · FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/blender-mocap-dejitter-ik-floor-lock-and-unirig-prep-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/blender-mocap-dejitter-ik-floor-lock-and-unirig-prep-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/blender-mocap-dejitter-ik-floor-lock-and-unirig-prep-skill"
+    },
+    {
+      "slug": "bria-rmbg-birefnet-and-iclight-relight-fal-skill",
+      "name": "Bria RMBG 2.0, BiRefNet v2 & IC-Light V2 fal.ai Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai API / Bria RMBG 2.0 / BiRefNet v2 / IC-Light V2",
+      "filename": "SKILL.md",
+      "file": "skills/bria-rmbg-birefnet-and-iclight-relight-fal-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/bria-rmbg-birefnet-and-iclight-relight-fal-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/bria-rmbg-birefnet-and-iclight-relight-fal-skill"
+    },
+    {
+      "slug": "bs-roformer-audio-separator-and-ffmpeg-stem-mix-skill",
+      "name": "BS-Roformer audio-separator & FFmpeg Stem Mix Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "python-audio-separator (MIT) · BS-Roformer · Meta SAM Audio · FFmpeg 7–9",
+      "filename": "SKILL.md",
+      "file": "skills/bs-roformer-audio-separator-and-ffmpeg-stem-mix-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/bs-roformer-audio-separator-and-ffmpeg-stem-mix-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/bs-roformer-audio-separator-and-ffmpeg-stem-mix-skill"
+    },
+    {
+      "slug": "build123d-mcp-cad-verification-and-stl-manifold-audit-skill",
+      "name": "build123d-mcp CAD Verification & Binary STL Manifold Audit Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "build123d (Apache 2.0 OCCT) · build123d-mcp · Zoo.dev KCL · PrusaSlicer CLI",
+      "filename": "SKILL.md",
+      "file": "skills/build123d-mcp-cad-verification-and-stl-manifold-audit-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/build123d-mcp-cad-verification-and-stl-manifold-audit-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/build123d-mcp-cad-verification-and-stl-manifold-audit-skill"
+    },
+    {
+      "slug": "c2pa-provenance-and-metadata-audit-skill",
+      "name": "C2PA Content Credentials and Metadata Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "c2patool (Content Authenticity)",
+      "filename": "SKILL.md",
+      "file": "skills/c2pa-provenance-and-metadata-audit-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/c2pa-provenance-and-metadata-audit-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/c2pa-provenance-and-metadata-audit-skill"
+    },
+    {
+      "slug": "comfyui-headless-batch-runner-skill",
+      "name": "ComfyUI Headless API Batch Runner Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "ComfyUI HTTP / WebSocket API",
+      "filename": "SKILL.md",
+      "file": "skills/comfyui-headless-batch-runner-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/comfyui-headless-batch-runner-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/comfyui-headless-batch-runner-skill"
+    },
+    {
+      "slug": "design-tokens-tailwind-v4-skill",
+      "name": "CSS Design Tokens and Tailwind v4 Theme Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Tailwind CSS v4 / Figma Variables",
+      "filename": "SKILL.md",
+      "file": "skills/design-tokens-tailwind-v4-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/design-tokens-tailwind-v4-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/design-tokens-tailwind-v4-skill"
+    },
+    {
+      "slug": "elevenlabs-audio-isolation-and-acx-master-skill",
+      "name": "ElevenLabs Audio Isolation & ACX / Podcast RSS Master Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai API / ElevenLabs Audio Isolation / FFmpeg / ffprobe",
+      "filename": "SKILL.md",
+      "file": "skills/elevenlabs-audio-isolation-and-acx-master-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/elevenlabs-audio-isolation-and-acx-master-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/elevenlabs-audio-isolation-and-acx-master-skill"
+    },
+    {
+      "slug": "elevenlabs-music-and-topaz-print-upscale-fal-skill",
+      "name": "ElevenLabs Music & Topaz Print Upscale fal.ai Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai API / ElevenLabs Music / Topaz Image Upscale / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/elevenlabs-music-and-topaz-print-upscale-fal-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/elevenlabs-music-and-topaz-print-upscale-fal-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/elevenlabs-music-and-topaz-print-upscale-fal-skill"
+    },
+    {
+      "slug": "elevenlabs-scribe-stt-to-srt-and-ass-captions-skill",
+      "name": "ElevenLabs Scribe v2 STT to Synced SRT & 9:16 ASS Captions Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai API / ElevenLabs Scribe v2 / Python / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/elevenlabs-scribe-stt-to-srt-and-ass-captions-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/elevenlabs-scribe-stt-to-srt-and-ass-captions-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/elevenlabs-scribe-stt-to-srt-and-ass-captions-skill"
+    },
+    {
+      "slug": "fashn-virtual-tryon-and-seedvr2-upscale-fal-skill",
+      "name": "FASHN Virtual Try-On & SeedVR2 Video Upscale fal.ai Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai API / FASHN Try-On v1.6 / ByteDance SeedVR2 / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/fashn-virtual-tryon-and-seedvr2-upscale-fal-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/fashn-virtual-tryon-and-seedvr2-upscale-fal-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/fashn-virtual-tryon-and-seedvr2-upscale-fal-skill"
+    },
+    {
+      "slug": "ffmpeg-vertical-captions-and-ducking",
+      "name": "FFmpeg 9:16 Safe-Zone Crop, Subtitle Burn & Audio Ducking Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/ffmpeg-vertical-captions-and-ducking.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ffmpeg-vertical-captions-and-ducking",
+      "rawUrl": "https://framesfield.com/raw/skills/ffmpeg-vertical-captions-and-ducking"
+    },
+    {
+      "slug": "ffmpeg-beat-sync-montage-and-concat-skill",
+      "name": "FFmpeg Beat-Sync Montage & Concat Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "FFmpeg CLI / Suno v6 / Kling 4.0 / Runway Gen-4",
+      "filename": "SKILL.md",
+      "file": "skills/ffmpeg-beat-sync-montage-and-concat-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ffmpeg-beat-sync-montage-and-concat-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/ffmpeg-beat-sync-montage-and-concat-skill"
+    },
+    {
+      "slug": "ffmpeg-color-grade-and-grain-match-skill",
+      "name": "FFmpeg Film Grain and LUT Match Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/ffmpeg-color-grade-and-grain-match-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ffmpeg-color-grade-and-grain-match-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/ffmpeg-color-grade-and-grain-match-skill"
+    },
+    {
+      "slug": "ffmpeg-optical-flow-fps-and-upscale-skill",
+      "name": "FFmpeg Frame Rate Conform and Upscale Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/ffmpeg-optical-flow-fps-and-upscale-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ffmpeg-optical-flow-fps-and-upscale-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/ffmpeg-optical-flow-fps-and-upscale-skill"
+    },
+    {
+      "slug": "motion-graphics-lower-thirds-ffmpeg-skill",
+      "name": "FFmpeg Motion Titles and Safe End-Card Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "FFmpeg / PNG Overlay / Satori",
+      "filename": "SKILL.md",
+      "file": "skills/motion-graphics-lower-thirds-ffmpeg-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/motion-graphics-lower-thirds-ffmpeg-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/motion-graphics-lower-thirds-ffmpeg-skill"
+    },
+    {
+      "slug": "ffmpeg-pregate-and-vlm-batch-qc-runner-skill",
+      "name": "FFmpeg Pre-Gate & VLM Structured-JSON Batch QC Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "FFmpeg 7–9 / Gemini 2.5 Flash Vision / GPT-4o mini Structured Outputs / OpenCV SFace",
+      "filename": "SKILL.md",
+      "file": "skills/ffmpeg-pregate-and-vlm-batch-qc-runner-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ffmpeg-pregate-and-vlm-batch-qc-runner-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/ffmpeg-pregate-and-vlm-batch-qc-runner-skill"
+    },
+    {
+      "slug": "ffmpeg-scene-cut-and-contact-sheet-skill",
+      "name": "FFmpeg Scene Detection and Contact Sheet Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "FFmpeg / ffprobe",
+      "filename": "SKILL.md",
+      "file": "skills/ffmpeg-scene-cut-and-contact-sheet-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ffmpeg-scene-cut-and-contact-sheet-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/ffmpeg-scene-cut-and-contact-sheet-skill"
+    },
+    {
+      "slug": "ffmpeg-loudness-conform",
+      "name": "FFmpeg Studio Conform & Loudness Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/ffmpeg-loudness-conform.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ffmpeg-loudness-conform",
+      "rawUrl": "https://framesfield.com/raw/skills/ffmpeg-loudness-conform"
+    },
+    {
+      "slug": "ffmpeg-transparent-webm-prores4444-overlay-skill",
+      "name": "FFmpeg Transparent WebM & ProRes 4444 Overlay Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "FFmpeg CLI / Remotion / DaVinci Resolve / OBS",
+      "filename": "SKILL.md",
+      "file": "skills/ffmpeg-transparent-webm-prores4444-overlay-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ffmpeg-transparent-webm-prores4444-overlay-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/ffmpeg-transparent-webm-prores4444-overlay-skill"
+    },
+    {
+      "slug": "flux-control-lora-and-depth-anything-video-fal-skill",
+      "name": "FLUX Control-LoRA & Depth Anything Video fal.ai Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai Queue API / FLUX Control-LoRA / Depth Anything Video / Wan VACE 14B / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/flux-control-lora-and-depth-anything-video-fal-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/flux-control-lora-and-depth-anything-video-fal-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/flux-control-lora-and-depth-anything-video-fal-skill"
+    },
+    {
+      "slug": "flux-lora-training-and-wan-vace-fal-skill",
+      "name": "FLUX LoRA Training & Wan VACE 14B fal.ai Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai Queue API / FLUX LoRA / Wan VACE 14B / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/flux-lora-training-and-wan-vace-fal-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/flux-lora-training-and-wan-vace-fal-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/flux-lora-training-and-wan-vace-fal-skill"
+    },
+    {
+      "slug": "gltf-transform-web-3d-compression-skill",
+      "name": "glTF-Transform Web 3D GLB Compression Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "glTF-Transform / WebGL / <model-viewer>",
+      "filename": "SKILL.md",
+      "file": "skills/gltf-transform-web-3d-compression-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/gltf-transform-web-3d-compression-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/gltf-transform-web-3d-compression-skill"
+    },
+    {
+      "slug": "nano-banana-3-svg-and-8k-batch-skill",
+      "name": "Google Nano Banana 3 Layered SVG, RGBA & 8K Batch Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Google Gemini API / Interactions API (gemini-nano-banana-3)",
+      "filename": "SKILL.md",
+      "file": "skills/nano-banana-3-svg-and-8k-batch-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/nano-banana-3-svg-and-8k-batch-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/nano-banana-3-svg-and-8k-batch-skill"
+    },
+    {
+      "slug": "image-to-3d-glb-asset-pipeline-skill",
+      "name": "Image-to-3D GLB Mesh and Blender Prep Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Tripo 3D / Meshy 3D / Blender GLB",
+      "filename": "SKILL.md",
+      "file": "skills/image-to-3d-glb-asset-pipeline-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/image-to-3d-glb-asset-pipeline-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/image-to-3d-glb-asset-pipeline-skill"
+    },
+    {
+      "slug": "image-keyframe-and-svg-asset-skill",
+      "name": "Keyframe Still and Recraft SVG Asset Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "FLUX 3 / Recraft V4.1 / Ideogram 4.6",
+      "filename": "SKILL.md",
+      "file": "skills/image-keyframe-and-svg-asset-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/image-keyframe-and-svg-asset-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/image-keyframe-and-svg-asset-skill"
+    },
+    {
+      "slug": "kokoro-local-apache-tts-batch-skill",
+      "name": "Kokoro-82M Local Apache 2.0 TTS Batch Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Kokoro-82M (Apache 2.0) / Python / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/kokoro-local-apache-tts-batch-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/kokoro-local-apache-tts-batch-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/kokoro-local-apache-tts-batch-skill"
+    },
+    {
+      "slug": "local-ace-step-qwen3-tts-and-sidechain-master-skill",
+      "name": "Local ACE-Step, Qwen3-TTS & Sidechain Master Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "ACE-Step 1.5 (MIT) · Alibaba Qwen3-TTS (Apache 2.0) · BS-Roformer · FFmpeg 7–9",
+      "filename": "SKILL.md",
+      "file": "skills/local-ace-step-qwen3-tts-and-sidechain-master-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/local-ace-step-qwen3-tts-and-sidechain-master-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/local-ace-step-qwen3-tts-and-sidechain-master-skill"
+    },
+    {
+      "slug": "sam2-video-masking-and-kling-o1-v2v-fal-skill",
+      "name": "Meta SAM 2 Video Masking & Kling O1 V2V fal.ai Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai Queue API / Meta SAM 2 / Kling O1 V2V Edit / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/sam2-video-masking-and-kling-o1-v2v-fal-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/sam2-video-masking-and-kling-o1-v2v-fal-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/sam2-video-masking-and-kling-o1-v2v-fal-skill"
+    },
+    {
+      "slug": "openai-tts-to-deepgram-cartesia-migration-skill",
+      "name": "OpenAI gpt-4o-mini-tts January 2027 Migration Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Deepgram Aura-2 / Cartesia Sonic-3.6 / ElevenLabs / Qwen3-TTS",
+      "filename": "SKILL.md",
+      "file": "skills/openai-tts-to-deepgram-cartesia-migration-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/openai-tts-to-deepgram-cartesia-migration-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/openai-tts-to-deepgram-cartesia-migration-skill"
+    },
+    {
+      "slug": "patina-pbr-orm-packer-and-sprite-atlas-skill",
+      "name": "PATINA PBR ORM Packer & Retro Diffusion Sprite Atlas Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "PATINA PBR API (fal.ai) / Retro Diffusion / Python Pillow / Unreal / Unity / Godot",
+      "filename": "SKILL.md",
+      "file": "skills/patina-pbr-orm-packer-and-sprite-atlas-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/patina-pbr-orm-packer-and-sprite-atlas-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/patina-pbr-orm-packer-and-sprite-atlas-skill"
+    },
+    {
+      "slug": "playcanvas-splat-transform-and-3dgs-delivery-skill",
+      "name": "PlayCanvas splat-transform & 3DGS Delivery Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "@playcanvas/splat-transform (MIT) · LichtFeld Studio (GPLv3) · Jawset Postshot · FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/playcanvas-splat-transform-and-3dgs-delivery-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/playcanvas-splat-transform-and-3dgs-delivery-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/playcanvas-splat-transform-and-3dgs-delivery-skill"
+    },
+    {
+      "slug": "print-300dpi-cmyk-bleed-export-skill",
+      "name": "Print 300 DPI Bleed and Sharp Export Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Sharp / 300 DPI Print / ComfyUI 4x",
+      "filename": "SKILL.md",
+      "file": "skills/print-300dpi-cmyk-bleed-export-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/print-300dpi-cmyk-bleed-export-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/print-300dpi-cmyk-bleed-export-skill"
+    },
+    {
+      "slug": "remotion-programmatic-video-skill",
+      "name": "Remotion Video and End-Card Compositor Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Remotion (React Video)",
+      "filename": "SKILL.md",
+      "file": "skills/remotion-programmatic-video-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/remotion-programmatic-video-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/remotion-programmatic-video-skill"
+    },
+    {
+      "slug": "responsive-layout-grid-and-typography-skill",
+      "name": "Responsive Grid and Fluid Typography CSS Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "CSS Grid / Fluid Type / Tailwind v4",
+      "filename": "SKILL.md",
+      "file": "skills/responsive-layout-grid-and-typography-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/responsive-layout-grid-and-typography-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/responsive-layout-grid-and-typography-skill"
+    },
+    {
+      "slug": "satori-og-card-and-chart-generator-skill",
+      "name": "Satori OG Image and SVG Data Chart Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Satori / Sharp / SVG-to-WebP",
+      "filename": "SKILL.md",
+      "file": "skills/satori-og-card-and-chart-generator-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/satori-og-card-and-chart-generator-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/satori-og-card-and-chart-generator-skill"
+    },
+    {
+      "slug": "seedance-seedream-fal-batch-skill",
+      "name": "Seedance 2.5 Video and Seedream 5.5 API Batch Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Seedream 5.5 / Seedance 2.5 / fal.ai",
+      "filename": "SKILL.md",
+      "file": "skills/seedance-seedream-fal-batch-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/seedance-seedream-fal-batch-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/seedance-seedream-fal-batch-skill"
+    },
+    {
+      "slug": "sharp-responsive-webp-image-pipeline-skill",
+      "name": "Sharp WebP, AVIF and Responsive Image Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Node.js Sharp / WebP & AVIF",
+      "filename": "SKILL.md",
+      "file": "skills/sharp-responsive-webp-image-pipeline-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/sharp-responsive-webp-image-pipeline-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/sharp-responsive-webp-image-pipeline-skill"
+    },
+    {
+      "slug": "svg-optimization-and-icon-system-skill",
+      "name": "SVG Optimization and Brand Icon System Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Recraft / Figma / SVGO",
+      "filename": "SKILL.md",
+      "file": "skills/svg-optimization-and-icon-system-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/svg-optimization-and-icon-system-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/svg-optimization-and-icon-system-skill"
+    },
+    {
+      "slug": "topaz-upscale-and-sync-lipsync-fal-skill",
+      "name": "Topaz 4K Upscale & Sync Lipsync 2.0 fal.ai Batch Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal.ai Queue API / Topaz Video API / Sync Lipsync 2.0 / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/topaz-upscale-and-sync-lipsync-fal-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/topaz-upscale-and-sync-lipsync-fal-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/topaz-upscale-and-sync-lipsync-fal-skill"
+    },
+    {
+      "slug": "openai-elevenlabs-narration-batch-skill",
+      "name": "TTS Voiceover and Foley Stem Batch Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Deepgram Aura-2 / Cartesia Sonic / ElevenLabs",
+      "filename": "SKILL.md",
+      "file": "skills/openai-elevenlabs-narration-batch-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/openai-elevenlabs-narration-batch-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/openai-elevenlabs-narration-batch-skill"
+    },
+    {
+      "slug": "v2a-foley-and-four-bus-ffmpeg-post-mix-skill",
+      "name": "V2A Synced Foley & 4-Bus FFmpeg Post-Mix Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Mirelo SFX 2.0 / ElevenLabs SFX v2 / MMAudio V2 (Temp) / FFmpeg 7–9",
+      "filename": "SKILL.md",
+      "file": "skills/v2a-foley-and-four-bus-ffmpeg-post-mix-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/v2a-foley-and-four-bus-ffmpeg-post-mix-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/v2a-foley-and-four-bus-ffmpeg-post-mix-skill"
+    },
+    {
+      "slug": "vhs-bwdif-restoration-and-prores-aces-prep-skill",
+      "name": "VHS bwdif Restoration & ProRes 422 HQ ACES Prep Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "FFmpeg 7–9 / ProRes 422 HQ / DaVinci Resolve ACEScct / BSD-3 GFPGAN v1.4 / Topaz",
+      "filename": "SKILL.md",
+      "file": "skills/vhs-bwdif-restoration-and-prores-aces-prep-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/vhs-bwdif-restoration-and-prores-aces-prep-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/vhs-bwdif-restoration-and-prores-aces-prep-skill"
+    },
+    {
+      "slug": "veo-kling-api-batch-runner",
+      "name": "Video API Async Polling and Batch Render Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Gemini Omni Flash / Kling 4.0 / Runway APIs",
+      "filename": "SKILL.md",
+      "file": "skills/veo-kling-api-batch-runner.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/veo-kling-api-batch-runner",
+      "rawUrl": "https://framesfield.com/raw/skills/veo-kling-api-batch-runner"
+    },
+    {
+      "slug": "wan-ltx-video-lora-training-and-musubi-tuner-skill",
+      "name": "Wan & LTX Video LoRA Training + musubi-tuner Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "fal-ai/wan-trainer / LTX-2.3 Trainer / kohya-ss/musubi-tuner / FFmpeg",
+      "filename": "SKILL.md",
+      "file": "skills/wan-ltx-video-lora-training-and-musubi-tuner-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/wan-ltx-video-lora-training-and-musubi-tuner-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/wan-ltx-video-lora-training-and-musubi-tuner-skill"
+    },
+    {
+      "slug": "whisper-srt-and-ass-caption-pipeline-skill",
+      "name": "Whisper Transcription and ASS Caption Skill",
+      "assetType": "SKILL.md",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "OpenAI Audio API / whisper.cpp",
+      "filename": "SKILL.md",
+      "file": "skills/whisper-srt-and-ass-caption-pipeline-skill.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/whisper-srt-and-ass-caption-pipeline-skill",
+      "rawUrl": "https://framesfield.com/raw/skills/whisper-srt-and-ass-caption-pipeline-skill"
+    },
+    {
+      "slug": "ad-creative-and-localization-qa-agent",
+      "name": "Ad Creative & Localization QA Critic Agent",
+      "assetType": "Subagent",
+      "codeLevel": "Beginner Setup (1 Command)",
+      "targetTool": "Remotion / FFmpeg / Meta & TikTok Ads QA",
+      "filename": "ad-localization-qa.md",
+      "file": "skills/ad-creative-and-localization-qa-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ad-creative-and-localization-qa-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/ad-creative-and-localization-qa-agent"
+    },
+    {
+      "slug": "licensing-and-brand-compliance-agent",
+      "name": "AI Licensing and Brand Compliance Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Commercial Licensing & Provenance Audit",
+      "filename": "rights-compliance-auditor.md",
+      "file": "skills/licensing-and-brand-compliance-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/licensing-and-brand-compliance-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/licensing-and-brand-compliance-agent"
+    },
+    {
+      "slug": "api-budget-estimator-agent",
+      "name": "AI Media Budget and Model Router Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Multi-Model Routing (Cloud + Local)",
+      "filename": "media-budget-router.md",
+      "file": "skills/api-budget-estimator-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/api-budget-estimator-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/api-budget-estimator-agent"
+    },
+    {
+      "slug": "shot-director-agent",
+      "name": "AI Video Shot Director Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Gemini Omni Flash / Kling 4.0 / Runway Gen-4 / FLUX",
+      "filename": "shot-director.md",
+      "file": "skills/shot-director-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/shot-director-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/shot-director-agent"
+    },
+    {
+      "slug": "brand-visual-consistency-agent",
+      "name": "Brand Visual and Asset Consistency Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Visual Brand QA / SVGs / Packshots",
+      "filename": "brand-visual-auditor.md",
+      "file": "skills/brand-visual-consistency-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/brand-visual-consistency-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/brand-visual-consistency-agent"
+    },
+    {
+      "slug": "design-handoff-and-spec-reviewer-agent",
+      "name": "Figma Handoff and Component Spec Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Figma MCP / Design Systems",
+      "filename": "design-handoff-reviewer.md",
+      "file": "skills/design-handoff-and-spec-reviewer-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/design-handoff-and-spec-reviewer-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/design-handoff-and-spec-reviewer-agent"
+    },
+    {
+      "slug": "thumbnail-and-hook-auditor-agent",
+      "name": "Thumbnail and First-3s Hook Auditor Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "YouTube / Reels / TikTok / Shorts",
+      "filename": "hook-thumbnail-auditor.md",
+      "file": "skills/thumbnail-and-hook-auditor-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/thumbnail-and-hook-auditor-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/thumbnail-and-hook-auditor-agent"
+    },
+    {
+      "slug": "ui-design-critic-and-a11y-agent",
+      "name": "UI Design Critic and Accessibility Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Playwright MCP / WCAG AA / Tailwind v4",
+      "filename": "ui-design-critic.md",
+      "file": "skills/ui-design-critic-and-a11y-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/ui-design-critic-and-a11y-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/ui-design-critic-and-a11y-agent"
+    },
+    {
+      "slug": "video-edit-pacing-and-script-agent",
+      "name": "Video Pacing, Script and Shot-List Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "Gemini Omni Flash / Runway Gen-4 / Seedance 2.5 / PixVerse V6",
+      "filename": "video-pacing-director.md",
+      "file": "skills/video-edit-pacing-and-script-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/video-edit-pacing-and-script-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/video-edit-pacing-and-script-agent"
+    },
+    {
+      "slug": "video-qc-delivery-agent",
+      "name": "Video QA and Broadcast Delivery Subagent",
+      "assetType": "Subagent",
+      "codeLevel": "Developer / Local Tooling",
+      "targetTool": "FFmpeg / ffprobe",
+      "filename": "video-qc-auditor.md",
+      "file": "skills/video-qc-delivery-agent.md",
+      "comfyFile": null,
+      "url": "https://framesfield.com/skills/video-qc-delivery-agent",
+      "rawUrl": "https://framesfield.com/raw/skills/video-qc-delivery-agent"
+    }
+  ],
+  "specs": [
+    {
+      "id": "ace-music-v1-flash",
+      "name": "ACE Music v1 Flash (Open Weights)",
+      "category": "audio",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 Local (8GB · <$500K)",
+      "license": "Apache 2.0 (Code) · ACE Music v1 Flash Community License (<$500K)",
+      "url": "https://framesfield.com/specs/ace-music-v1-flash"
+    },
+    {
+      "id": "ace-step-1-5",
+      "name": "ACE-Step 1.5 Open-Weight Music Foundation",
+      "category": "audio",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 Local MIT (<4GB VRAM)",
+      "license": "MIT License (Open Weights & Code)",
+      "url": "https://framesfield.com/specs/ace-step-1-5"
+    },
+    {
+      "id": "qwen3-tts",
+      "name": "Alibaba Qwen3-TTS (Open-Weight Voice Clone & Design)",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.00 Local Apache 2.0",
+      "license": "Apache 2.0 (Open Weights, Tokenizer & Code)",
+      "url": "https://framesfield.com/specs/qwen3-tts"
+    },
+    {
+      "id": "bs-roformer",
+      "name": "BS-Roformer Stem Separation (audio-separator)",
+      "category": "audio",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 Local Open-Weight",
+      "license": "MIT (audio-separator CLI) · Community UVR Open Model Weights (verify per-checkpoint attribution)",
+      "url": "https://framesfield.com/specs/bs-roformer"
+    },
+    {
+      "id": "cartesia-sonic",
+      "name": "Cartesia Sonic TTS API",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.04–$0.05 / 1k chars (~$0.04/min)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/cartesia-sonic"
+    },
+    {
+      "id": "chatterbox-tts",
+      "name": "Chatterbox TTS (MIT Open-Weight)",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.00 Local (MIT) · $0.025 / 1k chars",
+      "license": "MIT (Open-Weight)",
+      "url": "https://framesfield.com/specs/chatterbox-tts"
+    },
+    {
+      "id": "deepgram-aura-2",
+      "name": "Deepgram Aura-2 TTS API",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.030 / 1k chars (~$0.024/min)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/deepgram-aura-2"
+    },
+    {
+      "id": "elevenlabs-audio-isolation",
+      "name": "ElevenLabs Audio Isolation",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.10 / audio min",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/elevenlabs-audio-isolation"
+    },
+    {
+      "id": "elevenlabs-music",
+      "name": "ElevenLabs Music API",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.60 / min (rounded up)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/elevenlabs-music"
+    },
+    {
+      "id": "elevenlabs-scribe-stt",
+      "name": "ElevenLabs Scribe Speech-to-Text",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.008 / audio min (Scribe v2)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/elevenlabs-scribe-stt"
+    },
+    {
+      "id": "elevenlabs-sfx",
+      "name": "ElevenLabs Sound Effects v2",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "200 cr / clip (40 cr/sec)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/elevenlabs-sfx"
+    },
+    {
+      "id": "elevenlabs-tts",
+      "name": "ElevenLabs TTS & SFX",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.08 / 1k chars (~1 min)",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/elevenlabs-tts"
+    },
+    {
+      "id": "kokoro-82m",
+      "name": "Kokoro-82M (Open-Weight TTS)",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.00 Local · $0.02 / 1k chars API",
+      "license": "Apache 2.0 (Open-Weight)",
+      "url": "https://framesfield.com/specs/kokoro-82m"
+    },
+    {
+      "id": "meta-sam-audio",
+      "name": "Meta SAM Audio (Segment Anything for Audio)",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0 local · Serverless GPU",
+      "license": "Meta Custom SAM License (NOT Apache 2.0 / MIT)",
+      "url": "https://framesfield.com/specs/meta-sam-audio"
+    },
+    {
+      "id": "minimax-music-2",
+      "name": "MiniMax Music 2.0",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.03 / song (33 per $1)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/minimax-music-2"
+    },
+    {
+      "id": "mirelo-sfx-2",
+      "name": "Mirelo SFX 2.0 Video-to-Audio Foley",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "~$0.0215 / sec (10 cr/s)",
+      "license": "Commercial Hosted API & Subscription Tiers",
+      "url": "https://framesfield.com/specs/mirelo-sfx-2"
+    },
+    {
+      "id": "mmaudio-v2",
+      "name": "MMAudio V2 Video-to-Audio Foley",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.001–$0.002 / sec",
+      "license": "CC-BY-NC-4.0 (Upstream Model Weights) · Serverless API Wrapper",
+      "url": "https://framesfield.com/specs/mmaudio-v2"
+    },
+    {
+      "id": "openai-gpt-4o-mini-tts",
+      "name": "OpenAI GPT-4o mini TTS",
+      "category": "audio",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "~$0.015 / min",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/openai-gpt-4o-mini-tts"
+    },
+    {
+      "id": "stable-audio-open",
+      "name": "Stable Audio Open 1.0",
+      "category": "audio",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (Community License)",
+      "license": "Stability AI Community License (<$1M Rev)",
+      "url": "https://framesfield.com/specs/stable-audio-open"
+    },
+    {
+      "id": "suno-v5",
+      "name": "Suno v5",
+      "category": "audio",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$10/mo Pro (~$0.50 / master)",
+      "license": "Proprietary Commercial Subscription (Paid Download Cleared)",
+      "url": "https://framesfield.com/specs/suno-v5"
+    },
+    {
+      "id": "suno-v6",
+      "name": "Suno v6",
+      "category": "audio",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$10/mo Pro (~$0.50 / master)",
+      "license": "Proprietary Commercial Subscription (Paid Download Cleared)",
+      "url": "https://framesfield.com/specs/suno-v6"
+    },
+    {
+      "id": "ableton-live-mcp",
+      "name": "Ableton Live MCP (Remote Script Bridge)",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0 MIT Bridge (+ Live 12 $99–$749)",
+      "license": "MIT (Bridge) + Ableton Live Perpetual",
+      "url": "https://framesfield.com/specs/ableton-live-mcp"
+    },
+    {
+      "id": "build123d-cad",
+      "name": "build123d & build123d-mcp (Open-Source Python CAD)",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 Local Apache 2.0",
+      "license": "Apache 2.0 (build123d Python Kernel) · Open-Source MCP Wrappers",
+      "url": "https://framesfield.com/specs/build123d-cad"
+    },
+    {
+      "id": "comfyui-mcp",
+      "name": "ComfyUI MCP (Local Port 8188 Server)",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0 Local GPU (MIT vs AGPL-3.0)",
+      "license": "MIT (Community) / AGPL-3.0 (Comfy-Org)",
+      "url": "https://framesfield.com/specs/comfyui-mcp"
+    },
+    {
+      "id": "davinci-resolve-mcp",
+      "name": "DaVinci Resolve MCP (Studio Bridge)",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0 MIT Bridge (+ $295 Resolve Studio)",
+      "license": "MIT (Bridge) + Blackmagic Studio Perpetual",
+      "url": "https://framesfield.com/specs/davinci-resolve-mcp"
+    },
+    {
+      "id": "hyper3d-rodin",
+      "name": "Hyper3D Rodin (Gen-2)",
+      "category": "design",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.40 / 3D model",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/hyper3d-rodin"
+    },
+    {
+      "id": "jawset-postshot",
+      "name": "Jawset Postshot 3D Gaussian Splatting",
+      "category": "design",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "€17/mo Indie · €39/mo Studio",
+      "license": "Proprietary Commercial Desktop EULA (Floating License on Indie/Studio)",
+      "url": "https://framesfield.com/specs/jawset-postshot"
+    },
+    {
+      "id": "lichtfeld-studio",
+      "name": "LichtFeld Studio (Open-Source 3DGS)",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 Open Source (GPLv3)",
+      "license": "GNU General Public License v3.0 (GPLv3)",
+      "url": "https://framesfield.com/specs/lichtfeld-studio"
+    },
+    {
+      "id": "meshy-3d",
+      "name": "Meshy 3D API",
+      "category": "design",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.60 / textured 3D model",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/meshy-3d"
+    },
+    {
+      "id": "trellis-3d",
+      "name": "Microsoft TRELLIS (MIT 3D)",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (MIT Local · $0.02 API)",
+      "license": "MIT License (Open Weights)",
+      "url": "https://framesfield.com/specs/trellis-3d"
+    },
+    {
+      "id": "patina-pbr",
+      "name": "PATINA PBR Material & Texture API",
+      "category": "design",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.08 / PBR set · $0.17 / extract",
+      "license": "Hosted Commercial Serverless API",
+      "url": "https://framesfield.com/specs/patina-pbr"
+    },
+    {
+      "id": "plask-motion",
+      "name": "Plask Motion AI Single-Camera MoCap",
+      "category": "design",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$18/mo Std · $50/mo Pro",
+      "license": "Proprietary Commercial SaaS & Developer API",
+      "url": "https://framesfield.com/specs/plask-motion"
+    },
+    {
+      "id": "hunyuan-3d-2",
+      "name": "Tencent Hunyuan3D 2.0",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (Open-Weight · ~$0.48 API)",
+      "license": "Tencent Hunyuan Community License (<1M MAU · Non-EU/UK/KR)",
+      "url": "https://framesfield.com/specs/hunyuan-3d-2"
+    },
+    {
+      "id": "tripo-3d",
+      "name": "Tripo 3D API",
+      "category": "design",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.30 / textured 3D model",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/tripo-3d"
+    },
+    {
+      "id": "unreal-engine-mcp",
+      "name": "Unreal Engine 5 MCP (C++ TCP Bridge)",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0 Native / MIT ($0 Film Seats)",
+      "license": "Epic Games UE 5.9 EULA (Built-In MCP) · MIT (chongdashu/unreal-mcp)",
+      "url": "https://framesfield.com/specs/unreal-engine-mcp"
+    },
+    {
+      "id": "unirig-3d",
+      "name": "VAST AI UniRig (Universal 3D Auto-Rigging)",
+      "category": "design",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 Local Open-Weight (MIT)",
+      "license": "MIT License (Open Source Code & Weights)",
+      "url": "https://framesfield.com/specs/unirig-3d"
+    },
+    {
+      "id": "zoo-text-to-cad",
+      "name": "Zoo.dev Design Studio & Zookeeper KCL",
+      "category": "design",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$20/mo Plus · $99/mo Pro",
+      "license": "Apache 2.0 (KCL language & open tooling) · Proprietary Commercial Cloud Geometry Kernel & Design Studio",
+      "url": "https://framesfield.com/specs/zoo-text-to-cad"
+    },
+    {
+      "id": "adobe-firefly-4",
+      "name": "Adobe Firefly Image 4",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "Enterprise API · Web from $9.99/mo",
+      "license": "Proprietary Enterprise (IP Indemnified)",
+      "url": "https://framesfield.com/specs/adobe-firefly-4"
+    },
+    {
+      "id": "qwen-image",
+      "name": "Alibaba Qwen-Image (20B)",
+      "category": "image",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (Apache 2.0 Local)",
+      "license": "Apache 2.0 (20B Base & Edit)",
+      "url": "https://framesfield.com/specs/qwen-image"
+    },
+    {
+      "id": "birefnet-v2",
+      "name": "BiRefNet v2 Matte & Cutout",
+      "category": "image",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0 local (MIT) · ~$0.002 fal.ai",
+      "license": "MIT (Open Weights) · Hosted Serverless API",
+      "url": "https://framesfield.com/specs/birefnet-v2"
+    },
+    {
+      "id": "flux-3",
+      "name": "Black Forest Labs FLUX 3 Image",
+      "category": "image",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.048 / 1K · $0.009 Klein",
+      "license": "Proprietary API (FLUX 3 Image) · FLUX Kommunity License (FLUX 3 Image Klein 5.6B)",
+      "url": "https://framesfield.com/specs/flux-3"
+    },
+    {
+      "id": "flux-1-kontext-pro",
+      "name": "Black Forest Labs FLUX.1 Kontext Pro",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hybrid",
+      "displayPrice": "$0.04 / image",
+      "license": "Proprietary API ([pro]/[max]) · FLUX Non-Commercial License ([dev])",
+      "url": "https://framesfield.com/specs/flux-1-kontext-pro"
+    },
+    {
+      "id": "flux-1-schnell",
+      "name": "Black Forest Labs FLUX.1 Schnell",
+      "category": "image",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (Apache 2.0 Local)",
+      "license": "Apache 2.0 (Open Weights)",
+      "url": "https://framesfield.com/specs/flux-1-schnell"
+    },
+    {
+      "id": "flux-2-pro",
+      "name": "Black Forest Labs FLUX.2 Pro",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.03 / 1MP (+$0.015/MP)",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/flux-2-pro"
+    },
+    {
+      "id": "bria-fibo",
+      "name": "Bria FIBO & 3.2 API",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.032 / image · $0.018 RMBG",
+      "license": "Proprietary Enterprise (100% Licensed Data + IP Indemnified)",
+      "url": "https://framesfield.com/specs/bria-fibo"
+    },
+    {
+      "id": "bria-rmbg-2",
+      "name": "Bria RMBG 2.0 Background Removal",
+      "category": "image",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.018 / cutout ($0.03 w/ prompt)",
+      "license": "Proprietary Commercial API · CC BY-NC-4.0 Open Weights",
+      "url": "https://framesfield.com/specs/bria-rmbg-2"
+    },
+    {
+      "id": "seedream-4-5",
+      "name": "ByteDance Seedream 4.5",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.04 / image (1K–4K)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/seedream-4-5"
+    },
+    {
+      "id": "seedream-5-5",
+      "name": "ByteDance Seedream 5.5",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.020 – $0.035 / img",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/seedream-5-5"
+    },
+    {
+      "id": "codeformer-restore",
+      "name": "CodeFormer Face Restoration (Non-Commercial)",
+      "category": "image",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "~$0.0021 / MP (Non-Comm.)",
+      "license": "NTU S-Lab License 1.0 (Non-Commercial Only)",
+      "url": "https://framesfield.com/specs/codeformer-restore"
+    },
+    {
+      "id": "fashn-tryon-1-6",
+      "name": "FASHN Virtual Try-On v1.6",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.075 / try-on image",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/fashn-tryon-1-6"
+    },
+    {
+      "id": "flux-control-lora",
+      "name": "FLUX Control-LoRA Depth & Canny",
+      "category": "image",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.04 / MP LoRA · $0.05 / MP Pro",
+      "license": "Hosted Commercial API · BFL Dev Non-Commercial Local Weights",
+      "url": "https://framesfield.com/specs/flux-control-lora"
+    },
+    {
+      "id": "flux-lora-trainer",
+      "name": "FLUX LoRA Fast Trainer & Inference",
+      "category": "image",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$2.00 / train · $0.035 / MP",
+      "license": "Hosted Commercial Inference · Portable .safetensors Adapter",
+      "url": "https://framesfield.com/specs/flux-lora-trainer"
+    },
+    {
+      "id": "gemini-flash-vision-qc",
+      "name": "Gemini 2.5 Flash Vision QC Judge",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "~$0.0001–$0.0003 / QC",
+      "license": "Commercial Cloud API (Paid Tier / Vertex AI)",
+      "url": "https://framesfield.com/specs/gemini-flash-vision-qc"
+    },
+    {
+      "id": "gfpgan-restore",
+      "name": "GFPGAN Face Restoration (Commercial BSD-3)",
+      "category": "image",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0 local · ~$0.002 / run",
+      "license": "BSD-3-Clause / Apache-2.0 (Commercial Safe)",
+      "url": "https://framesfield.com/specs/gfpgan-restore"
+    },
+    {
+      "id": "gemini-2-5-flash-image",
+      "name": "Google Gemini 2.5 Flash Image",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.039 / image",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/gemini-2-5-flash-image"
+    },
+    {
+      "id": "gemini-3-1-flash-image",
+      "name": "Google Gemini 3.1 Flash Image",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.067 / 1K · $0.151 / 4K",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/gemini-3-1-flash-image"
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "name": "Google Gemini Nano Banana 3",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.0336 / 1K · $0.113 / 4K",
+      "license": "Proprietary API (Paid Tier Only · Zero-Training Guarantee)",
+      "url": "https://framesfield.com/specs/gemini-nano-banana-3"
+    },
+    {
+      "id": "gemini-nano-banana-2-1",
+      "name": "Google Nano Banana 2.1",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.034 / 1K · $0.113 / 4K",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/gemini-nano-banana-2-1"
+    },
+    {
+      "id": "gpt-4o-mini-vision-qc",
+      "name": "GPT-4o mini Vision QC Judge",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "~$0.00012 / 1024px QC",
+      "license": "Commercial Cloud API",
+      "url": "https://framesfield.com/specs/gpt-4o-mini-vision-qc"
+    },
+    {
+      "id": "hidream-i1",
+      "name": "HiDream-I1 (17B MIT)",
+      "category": "image",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (MIT Local · $0.05/MP API)",
+      "license": "MIT License (Open Weights)",
+      "url": "https://framesfield.com/specs/hidream-i1"
+    },
+    {
+      "id": "iclight-v2",
+      "name": "IC-Light V2 Product & Interior Relighting",
+      "category": "image",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.10 / output megapixel",
+      "license": "Hosted Commercial API · Apache-2.0 v1 Local Roots",
+      "url": "https://framesfield.com/specs/iclight-v2"
+    },
+    {
+      "id": "ideogram-3",
+      "name": "Ideogram 3.0",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.03 – $0.09 / img",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/ideogram-3"
+    },
+    {
+      "id": "ideogram-4-6",
+      "name": "Ideogram 4.6",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.008 – $0.20 / img",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/ideogram-4-6"
+    },
+    {
+      "id": "ideogram-4-6-dev",
+      "name": "Ideogram 4.6 Dev (Open Weights)",
+      "category": "image",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 Local (24GB FP8/NF4)",
+      "license": "Apache 2.0 (Code) · Gated Ideogram 4.6 License (<$1M Commercial)",
+      "url": "https://framesfield.com/specs/ideogram-4-6-dev"
+    },
+    {
+      "id": "midjourney-v7",
+      "name": "Midjourney v7",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$10–$60/mo (~$0.05/job)",
+      "license": "Proprietary Subscription (>$1M Pro/Mega rule)",
+      "url": "https://framesfield.com/specs/midjourney-v7"
+    },
+    {
+      "id": "midjourney-v8",
+      "name": "Midjourney V8",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$10–$60/mo (~$0.05/job)",
+      "license": "Proprietary Subscription (>$1M Pro/Mega rule)",
+      "url": "https://framesfield.com/specs/midjourney-v8"
+    },
+    {
+      "id": "midjourney-v9",
+      "name": "Midjourney V9",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$10–$120/mo (~$0.05/job)",
+      "license": "Proprietary Subscription (>$1M Pro/Mega & Stealth Rule)",
+      "url": "https://framesfield.com/specs/midjourney-v9"
+    },
+    {
+      "id": "gpt-image-1",
+      "name": "OpenAI GPT Image 1",
+      "category": "image",
+      "status": "discontinued",
+      "deployment": "hosted",
+      "displayPrice": "$0.011 – $0.167 / img",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/gpt-image-1"
+    },
+    {
+      "id": "recraft-v3",
+      "name": "Recraft V3",
+      "category": "image",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.04 raster · $0.08 SVG",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/recraft-v3"
+    },
+    {
+      "id": "recraft-v4-1",
+      "name": "Recraft V4.1",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.035 raster · $0.08 SVG",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/recraft-v4-1"
+    },
+    {
+      "id": "retro-diffusion",
+      "name": "Retro Diffusion Pixel Art & Sprite API",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.03–$0.18 / sprite · $5 min credit",
+      "license": "Commercial Prepaid Credit API & Aseprite Plugin",
+      "url": "https://framesfield.com/specs/retro-diffusion"
+    },
+    {
+      "id": "topaz-image-upscale",
+      "name": "Topaz Image Upscale API",
+      "category": "image",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.08 (24MP) – $0.32 (96MP)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/topaz-image-upscale"
+    },
+    {
+      "id": "wan-2-2",
+      "name": "Alibaba Wan 2.2 (A14B MoE)",
+      "category": "video",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (Open-Weight)",
+      "license": "Apache 2.0",
+      "url": "https://framesfield.com/specs/wan-2-2"
+    },
+    {
+      "id": "wan-vace-14b",
+      "name": "Alibaba Wan VACE 14B Video Editor",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.08 / sec (720p) · $0 local",
+      "license": "Apache-2.0 (Open Weights) · Hosted Serverless API",
+      "url": "https://framesfield.com/specs/wan-vace-14b"
+    },
+    {
+      "id": "beeble-switchlight-3",
+      "name": "Beeble SwitchLight 3.0 & SwitchX",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.10–$0.30 / 30 frames API",
+      "license": "Proprietary Commercial Cloud / API / Local Desktop License",
+      "url": "https://framesfield.com/specs/beeble-switchlight-3"
+    },
+    {
+      "id": "flux-3-1-video",
+      "name": "Black Forest Labs FLUX 3.1 Video",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.10–$0.44 / sec",
+      "license": "Proprietary API (Enterprise Custom Weights Only)",
+      "url": "https://framesfield.com/specs/flux-3-1-video"
+    },
+    {
+      "id": "seedance-1-pro",
+      "name": "ByteDance Seedance 1.0 Pro",
+      "category": "video",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "~$0.124 / sec (1080p)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/seedance-1-pro"
+    },
+    {
+      "id": "seedance-2-5",
+      "name": "ByteDance Seedance 2.5",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "~$0.22 – $1.84 / sec",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/seedance-2-5"
+    },
+    {
+      "id": "seedvr2-video-upscale",
+      "name": "ByteDance SeedVR2 Video Upscaler",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.001 / output MP · $0 local",
+      "license": "Apache-2.0 (Open Weights) · Hosted Serverless API",
+      "url": "https://framesfield.com/specs/seedvr2-video-upscale"
+    },
+    {
+      "id": "depth-anything-v2",
+      "name": "Depth Anything V2 & Video Depth API",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.04 / sec API · $0 local ViT-S",
+      "license": "Apache-2.0 (Small ViT-S) · CC-BY-NC-4.0 (Base/Large/Giant)",
+      "url": "https://framesfield.com/specs/depth-anything-v2"
+    },
+    {
+      "id": "gemini-omni-flash",
+      "name": "Google Gemini Omni 1.2 Flash",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "~$0.07 / sec (720p)",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/gemini-omni-flash"
+    },
+    {
+      "id": "veo-3-1",
+      "name": "Google Veo 3.1",
+      "category": "video",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.40 / sec",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/veo-3-1"
+    },
+    {
+      "id": "kling-2-6",
+      "name": "Kling 2.6 Pro",
+      "category": "video",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.14 / sec",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/kling-2-6"
+    },
+    {
+      "id": "kling-4",
+      "name": "Kling 4.0",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.157 – $0.549 / sec",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/kling-4"
+    },
+    {
+      "id": "kling-o1-v2v-edit",
+      "name": "Kling O1 Video-to-Video Edit",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.168 / sec ($0.84 / 5s)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/kling-o1-v2v-edit"
+    },
+    {
+      "id": "ltx-2",
+      "name": "Lightricks LTX-2 (Open-Weight AV)",
+      "category": "video",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (Open-Weight AV)",
+      "license": "LTX-2 Community License (<$10M Rev)",
+      "url": "https://framesfield.com/specs/ltx-2"
+    },
+    {
+      "id": "ltx-lora-trainer",
+      "name": "LTX-2 / LTX-2.3 Video LoRA Trainer",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$2.20–$4.80 / 1k steps",
+      "license": "Hosted Commercial API · Lightricks Open-Weight License",
+      "url": "https://framesfield.com/specs/ltx-lora-trainer"
+    },
+    {
+      "id": "luma-ray-3",
+      "name": "Luma Ray 3.2",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.20 / sec (720p SDR)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/luma-ray-3"
+    },
+    {
+      "id": "sam2-video",
+      "name": "Meta SAM 2 Video Segmentation",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.00 local · ~$0.02/clip API",
+      "license": "Apache-2.0 (Open Weights) · Hosted Serverless API",
+      "url": "https://framesfield.com/specs/sam2-video"
+    },
+    {
+      "id": "meta-sam-3",
+      "name": "Meta SAM 3 & SAM 3.1 Concept Segmentation",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0 local · ~$0.005/req API",
+      "license": "Meta Custom SAM License (NOT Apache 2.0 — see SAM 2 for unrestricted Apache 2.0)",
+      "url": "https://framesfield.com/specs/meta-sam-3"
+    },
+    {
+      "id": "minimax-h3",
+      "name": "MiniMax H3 (Hailuo 3)",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.08 – $0.13 / sec",
+      "license": "Proprietary Cloud API · MiniMax H3 Community License (768p H3-Base weights; regional exclusions apply)",
+      "url": "https://framesfield.com/specs/minimax-h3"
+    },
+    {
+      "id": "minimax-hailuo-02",
+      "name": "MiniMax Hailuo 02",
+      "category": "video",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.082 / sec (1080p)",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/minimax-hailuo-02"
+    },
+    {
+      "id": "sora-2",
+      "name": "OpenAI Sora 2",
+      "category": "video",
+      "status": "discontinued",
+      "deployment": "hosted",
+      "displayPrice": "Discontinued (was $0.10 – $0.50 / sec)",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/sora-2"
+    },
+    {
+      "id": "pika-2-2",
+      "name": "Pika 2.2",
+      "category": "video",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.04/s (720p) · $0.09/s (1080p)",
+      "license": "Proprietary Commercial API & Subscription",
+      "url": "https://framesfield.com/specs/pika-2-2"
+    },
+    {
+      "id": "pika-h3-flex",
+      "name": "Pika H3 Flex",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$0.01 – $0.08 / sec",
+      "license": "Proprietary Hosted API · Open Adapter Weights (inherits MiniMax H3 base license terms)",
+      "url": "https://framesfield.com/specs/pika-h3-flex"
+    },
+    {
+      "id": "pixverse-v4-5",
+      "name": "PixVerse v4.5 API",
+      "category": "video",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.04/s (720p) · $0.08/s (1080p)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/pixverse-v4-5"
+    },
+    {
+      "id": "pixverse-v6",
+      "name": "PixVerse V6",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.045 – $0.115 / sec",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/pixverse-v6"
+    },
+    {
+      "id": "runway-act-two",
+      "name": "Runway Act-Two",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.05 / sec ($3.00 / min)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/runway-act-two"
+    },
+    {
+      "id": "runway-aleph-2",
+      "name": "Runway Aleph 2.0",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.28 / sec ($0.56 min)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/runway-aleph-2"
+    },
+    {
+      "id": "runway-gen-4",
+      "name": "Runway Gen-4 Turbo",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.05 / sec",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/runway-gen-4"
+    },
+    {
+      "id": "runway-gen-4-5",
+      "name": "Runway Gen-4.5",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.12 / sec",
+      "license": "Proprietary API",
+      "url": "https://framesfield.com/specs/runway-gen-4-5"
+    },
+    {
+      "id": "sync-lipsync-2",
+      "name": "Sync Lipsync 2.0",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.05 – $0.083 / sec ($3 – $5 / min)",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/sync-lipsync-2"
+    },
+    {
+      "id": "hunyuan-video-1-5",
+      "name": "Tencent HunyuanVideo 1.5",
+      "category": "video",
+      "status": "current",
+      "deployment": "open-weight",
+      "displayPrice": "$0.00 (Open-Weight · $0.075/s API)",
+      "license": "Tencent Hunyuan Community License",
+      "url": "https://framesfield.com/specs/hunyuan-video-1-5"
+    },
+    {
+      "id": "topaz-video-upscale",
+      "name": "Topaz Video Upscale API",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.01 – $0.08 / sec (2× at 60fps)",
+      "license": "Proprietary Commercial API & Desktop Subscription",
+      "url": "https://framesfield.com/specs/topaz-video-upscale"
+    },
+    {
+      "id": "vidu-q2",
+      "name": "Vidu Q2 API",
+      "category": "video",
+      "status": "legacy",
+      "deployment": "hosted",
+      "displayPrice": "$0.05 – $0.10 / sec",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/vidu-q2"
+    },
+    {
+      "id": "vidu-q4",
+      "name": "Vidu Q4",
+      "category": "video",
+      "status": "current",
+      "deployment": "hosted",
+      "displayPrice": "$0.045 – $0.39 / sec",
+      "license": "Proprietary Commercial API",
+      "url": "https://framesfield.com/specs/vidu-q4"
+    },
+    {
+      "id": "wan-lora-trainer",
+      "name": "Wan Video LoRA Trainer (fal.ai & musubi-tuner)",
+      "category": "video",
+      "status": "current",
+      "deployment": "hybrid",
+      "displayPrice": "$5.00 / 1k steps · $0 local",
+      "license": "Apache-2.0 (Wan Weights & Local Training) · Hosted Commercial API",
+      "url": "https://framesfield.com/specs/wan-lora-trainer"
+    }
+  ],
+  "workflows": [
+    {
+      "slug": "3d-gaussian-splat-virtual-camera-plate-to-ai-video-shot-pipeline",
+      "title": "3D Gaussian Splat Virtual Camera Plate to Multi-Angle AI Video Pipeline",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/3d-gaussian-splat-virtual-camera-plate-to-ai-video-shot-pipeline"
+    },
+    {
+      "slug": "four-bus-dialogue-foley-room-tone-broadcast-mix-pipeline",
+      "title": "4-Bus Dialogue, Foley, Room Tone & Broadcast Mix Pipeline ($0 FFmpeg)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/four-bus-dialogue-foley-room-tone-broadcast-mix-pipeline"
+    },
+    {
+      "slug": "programmatic-ad-variant-matrix-remotion-pipeline",
+      "title": "50-Variant Dynamic Ad Matrix with Remotion",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/programmatic-ad-variant-matrix-remotion-pipeline"
+    },
+    {
+      "slug": "ace-music-v1-flash-8gb-local-48khz-soundtrack-pipeline",
+      "title": "ACE Music v1 Flash Local 8GB / Mac MLX 48 kHz Soundtrack Pipeline ($0)",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/ace-music-v1-flash-8gb-local-48khz-soundtrack-pipeline"
+    },
+    {
+      "slug": "ace-step-1-5-local-commercial-soundtrack-and-stem-master-pipeline",
+      "title": "ACE-Step 1.5 Local Commercial Soundtrack & Stem Master Pipeline ($0 MIT)",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/ace-step-1-5-local-commercial-soundtrack-and-stem-master-pipeline"
+    },
+    {
+      "slug": "ai-3d-mesh-auto-rigging-retopology-and-game-animation-pipeline",
+      "title": "AI 3D Mesh Auto-Rigging, Retopology & Game-Ready Animation Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/ai-3d-mesh-auto-rigging-retopology-and-game-animation-pipeline"
+    },
+    {
+      "slug": "ai-3d-creature-mesh-to-unirig-auto-rig-and-mocap-retarget-pipeline",
+      "title": "AI Creature & Character Mesh to UniRig Auto-Rig & Game Export Pipeline ($0 MIT)",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/ai-3d-creature-mesh-to-unirig-auto-rig-and-mocap-retarget-pipeline"
+    },
+    {
+      "slug": "ai-video-color-match-and-film-grain-finishing",
+      "title": "AI Video Color Match, Film Grain and Master Export",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/ai-video-color-match-and-film-grain-finishing"
+    },
+    {
+      "slug": "ai-video-to-prores-10bit-and-davinci-aces-roundtrip-pipeline",
+      "title": "AI Video to 10-Bit ProRes 422 HQ & DaVinci ACES Round-Trip Pipeline ($0)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/ai-video-to-prores-10bit-and-davinci-aces-roundtrip-pipeline"
+    },
+    {
+      "slug": "animate-a-photo-into-a-video-clip",
+      "title": "Animate a Photo Into a Short Video Clip (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/animate-a-photo-into-a-video-clip"
+    },
+    {
+      "slug": "architecture-floorplan-to-walkthrough-pipeline",
+      "title": "Architecture Sketch to 4K Interior Walkthrough",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/architecture-floorplan-to-walkthrough-pipeline"
+    },
+    {
+      "slug": "archival-vhs-bwdif-deinterlace-and-wax-free-restoration-pipeline",
+      "title": "Archival VHS bwdif De-Interlace & Wax-Free Restoration Pipeline ($0–$0.08/s)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/archival-vhs-bwdif-deinterlace-and-wax-free-restoration-pipeline"
+    },
+    {
+      "slug": "short-form-repurpose-automation",
+      "title": "Automated 16:9-to-9:16 Short-Form Repurposing & Caption Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/short-form-repurpose-automation"
+    },
+    {
+      "slug": "automated-speech-to-text-subtitles-and-chapter-clips-pipeline",
+      "title": "Automated Speech-to-Text Subtitles, Karaoke Captions & Chapter Clips Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/automated-speech-to-text-subtitles-and-chapter-clips-pipeline"
+    },
+    {
+      "slug": "beat-synced-music-video-and-trailer-pipeline",
+      "title": "Beat-Synced Music Video and Trailer Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/beat-synced-music-video-and-trailer-pipeline"
+    },
+    {
+      "slug": "blender-greybox-to-photoreal-render-flux-control-lora-pipeline",
+      "title": "Blender Greybox to Photoreal Render via FLUX Control-LoRA ($0.04–$0.05)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/blender-greybox-to-photoreal-render-flux-control-lora-pipeline"
+    },
+    {
+      "slug": "brand-icon-and-illustration-kit-pipeline",
+      "title": "Brand Icon and Editable SVG Illustration Kit",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/brand-icon-and-illustration-kit-pipeline"
+    },
+    {
+      "slug": "ai-packaging-and-brand-mockup-to-300dpi-print-pipeline",
+      "title": "Brand Packaging Mockup to Press-Ready 300 DPI Print PDF",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/ai-packaging-and-brand-mockup-to-300dpi-print-pipeline"
+    },
+    {
+      "slug": "bs-roformer-sota-stem-separation-and-instrumental-remix-pipeline",
+      "title": "BS-Roformer SOTA Stem Separation & Commercial Instrumental Bed Pipeline ($0)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/bs-roformer-sota-stem-separation-and-instrumental-remix-pipeline"
+    },
+    {
+      "slug": "claude-ableton-live-mcp-midi-arrangement-and-sound-design-pipeline",
+      "title": "Claude + Ableton Live MCP Editable MIDI Arrangement & Stem Pipeline ($0 MIT)",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/claude-ableton-live-mcp-midi-arrangement-and-sound-design-pipeline"
+    },
+    {
+      "slug": "claude-build123d-mcp-closed-loop-cad-to-watertight-step-stl-pipeline",
+      "title": "Claude + build123d-mcp Closed-Loop Code-CAD to Watertight STEP & STL Pipeline ($0)",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/claude-build123d-mcp-closed-loop-cad-to-watertight-step-stl-pipeline"
+    },
+    {
+      "slug": "claude-davinci-resolve-studio-mcp-timeline-assembly-and-markers-pipeline",
+      "title": "Claude + DaVinci Resolve Studio MCP Timeline Assembly & Markers Pipeline",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/claude-davinci-resolve-studio-mcp-timeline-assembly-and-markers-pipeline"
+    },
+    {
+      "slug": "claude-unreal-engine-5-mcp-scene-blockout-and-blueprint-pipeline",
+      "title": "Claude + Unreal Engine 5.9 MCP Scene Blockout, Splats & Blueprint Pipeline",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/claude-unreal-engine-5-mcp-scene-blockout-and-blueprint-pipeline"
+    },
+    {
+      "slug": "comfyui-mcp-headless-batch-render-to-resolve-bin-automation-pipeline",
+      "title": "ComfyUI MCP Headless Batch Render to Resolve Bin Automation Pipeline ($0)",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/comfyui-mcp-headless-batch-render-to-resolve-bin-automation-pipeline"
+    },
+    {
+      "slug": "ai-music-stems-and-commercial-soundtracking-pipeline",
+      "title": "Commercial AI Music, Stems & 3-Track Soundtracking Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/ai-music-stems-and-commercial-soundtracking-pipeline"
+    },
+    {
+      "slug": "consistent-character-pipeline",
+      "title": "Consistent Character Sheet to Multi-Shot Video Pipeline",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/consistent-character-pipeline"
+    },
+    {
+      "slug": "consistent-executive-headshots-and-team-portraits-pipeline",
+      "title": "Consistent Executive Headshots & Remote Team Portrait System",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/consistent-executive-headshots-and-team-portraits-pipeline"
+    },
+    {
+      "slug": "stop-motion-and-stylized-animation-short-pipeline",
+      "title": "Consistent Stop-Motion & Stylized 2D Animation Short (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/stop-motion-and-stylized-animation-short-pipeline"
+    },
+    {
+      "slug": "custom-flux-lora-brand-style-and-character-training-pipeline",
+      "title": "Custom FLUX LoRA Brand Style & Character Training Pipeline ($2.00)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/custom-flux-lora-brand-style-and-character-training-pipeline"
+    },
+    {
+      "slug": "depth-guided-camera-previs-to-video-pipeline",
+      "title": "Depth-Guided Camera Pre-Vis to Video Pipeline ($0.64 / 5s Shot)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/depth-guided-camera-previs-to-video-pipeline"
+    },
+    {
+      "slug": "design-system-audit-and-token-migration",
+      "title": "Design System Audit and Tailwind v4 Migration",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/design-system-audit-and-token-migration"
+    },
+    {
+      "slug": "ecommerce-catalog-packshot-batch-pipeline",
+      "title": "E-Commerce Catalog Packshot and 3D GLB Batch",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/ecommerce-catalog-packshot-batch-pipeline"
+    },
+    {
+      "slug": "ecommerce-product-commercial-pipeline",
+      "title": "E-Commerce Product Hero Shot to 15-Second Ad (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/ecommerce-product-commercial-pipeline"
+    },
+    {
+      "slug": "edit-one-thing-in-a-photo",
+      "title": "Edit One Thing in a Photo With AI and Keep the Rest (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/edit-one-thing-in-a-photo"
+    },
+    {
+      "slug": "empty-room-to-ai-virtual-staging-and-real-estate-walkthrough-pipeline",
+      "title": "Empty Room Photo to MLS-Safe AI Virtual Staging & Walkthrough Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/empty-room-to-ai-virtual-staging-and-real-estate-walkthrough-pipeline"
+    },
+    {
+      "slug": "fashion-apparel-multi-ref-lookbook-pipeline",
+      "title": "Fashion Apparel Lookbook and Motion Loop System",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/fashion-apparel-multi-ref-lookbook-pipeline"
+    },
+    {
+      "slug": "figma-design-to-astro-landing-section",
+      "title": "Figma Frame to Responsive Astro/Tailwind Component via MCP",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/figma-design-to-astro-landing-section"
+    },
+    {
+      "slug": "flat-lay-garment-to-on-model-virtual-try-on-pipeline",
+      "title": "Flat-Lay Garment to On-Model Virtual Try-On & Zoom PDP Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/flat-lay-garment-to-on-model-virtual-try-on-pipeline"
+    },
+    {
+      "slug": "flux-3-1-video-multimodal-ref2v-commercial-pipeline",
+      "title": "FLUX 3.1 Video Multi-Reference Commercial Pipeline ($5–$9)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/flux-3-1-video-multimodal-ref2v-commercial-pipeline"
+    },
+    {
+      "slug": "local-apache-image-and-typography-studio",
+      "title": "Free Local Commercial Stills and Poster Studio",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/local-apache-image-and-typography-studio"
+    },
+    {
+      "slug": "nano-banana-3-layered-svg-and-8k-decomposition-pipeline",
+      "title": "Google Nano Banana 3 Layered SVG, RGBA Decomposition & 8K API Pipeline",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/nano-banana-3-layered-svg-and-8k-decomposition-pipeline"
+    },
+    {
+      "slug": "youtube-thumbnail-and-brand-kit-pipeline",
+      "title": "High-Contrast YouTube Thumbnail & Brand Kit System (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/youtube-thumbnail-and-brand-kit-pipeline"
+    },
+    {
+      "slug": "ideogram-4-6-dev-local-24gb-comfyui-typography-pipeline",
+      "title": "Ideogram 4.6 Dev Local 24GB ComfyUI Typography & Edit Pipeline ($0)",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/ideogram-4-6-dev-local-24gb-comfyui-typography-pipeline"
+    },
+    {
+      "slug": "indie-game-3d-prop-and-sfx-asset-pipeline",
+      "title": "Indie Game 3D Prop, Auto-Rig and SFX Asset Pack",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/indie-game-3d-prop-and-sfx-asset-pipeline"
+    },
+    {
+      "slug": "kling-o1-natural-language-v2v-subject-swap-pipeline",
+      "title": "Kling O1 Natural-Language V2V Subject, Wardrobe & Set Swap Pipeline ($0.84 / 5s)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/kling-o1-natural-language-v2v-subject-swap-pipeline"
+    },
+    {
+      "slug": "local-24gb-wan-2-2-musubi-tuner-lora-training-pipeline",
+      "title": "Local 24GB VRAM Wan 2.2 LoRA Training via musubi-tuner ($0 Apache-2.0)",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/local-24gb-wan-2-2-musubi-tuner-lora-training-pipeline"
+    },
+    {
+      "slug": "open-weight-local-video-render",
+      "title": "Local Zero-API-Cost Image-to-Video Pipeline with Wan 2.2 MoE & ComfyUI",
+      "setupType": "Local GPU (ComfyUI)",
+      "url": "https://framesfield.com/workflows/open-weight-local-video-render"
+    },
+    {
+      "slug": "first-last-frame-transition-sequence",
+      "title": "Locked First-and-Last Frame Match-Cut Sequence (Gemini Omni Flash)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/first-last-frame-transition-sequence"
+    },
+    {
+      "slug": "low-cost-jingle-and-vocal-ad-song-pipeline",
+      "title": "Low-Cost Vocal Jingle & Commercial Ad Song Pipeline ($0.03 / Draft)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/low-cost-jingle-and-vocal-ad-song-pipeline"
+    },
+    {
+      "slug": "first-vertical-short-with-captions",
+      "title": "Make Your First 15-Second Vertical Short With Captions (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/first-vertical-short-with-captions"
+    },
+    {
+      "slug": "first-ai-music-bed",
+      "title": "Make Your First AI Music Bed for a Video (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/first-ai-music-bed"
+    },
+    {
+      "slug": "first-simple-logo-or-icon",
+      "title": "Make Your First Simple Logo or Icon With AI (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/first-simple-logo-or-icon"
+    },
+    {
+      "slug": "meshy-api-v2-t3-quads-and-remote-mcp-blender-pipeline",
+      "title": "Meshy API v2 Default-Quad T3 Preview & Remote MCP to Blender / WebGL Pipeline",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/meshy-api-v2-t3-quads-and-remote-mcp-blender-pipeline"
+    },
+    {
+      "slug": "sam2-masking-and-wan-vace-video-object-removal-pipeline",
+      "title": "Meta SAM 2 Masking + Wan VACE 14B Video Object Removal Pipeline ($0.42–$0.82 / 5s)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/sam2-masking-and-wan-vace-video-object-removal-pipeline"
+    },
+    {
+      "slug": "meta-sam-3-open-vocabulary-text-roto-and-vfx-composite-pipeline",
+      "title": "Meta SAM 3.1 Open-Vocabulary Text Roto & Commercial VFX Composite Pipeline",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/meta-sam-3-open-vocabulary-text-roto-and-vfx-composite-pipeline"
+    },
+    {
+      "slug": "multi-shot-narrative-trailer-seedance-veo",
+      "title": "Multi-Shot Narrative Trailer with Seedance 2.5 and Gemini Omni Flash",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/multi-shot-narrative-trailer-seedance-veo"
+    },
+    {
+      "slug": "multi-speaker-audiobook-and-narrative-podcast-pipeline",
+      "title": "Multi-Speaker Audiobook & Narrative Podcast Production Pipeline (Open-Weight + FFmpeg)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/multi-speaker-audiobook-and-narrative-podcast-pipeline"
+    },
+    {
+      "slug": "multilingual-video-dubbing-and-localization-pipeline",
+      "title": "Multilingual Video Dubbing and Localization",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/multilingual-video-dubbing-and-localization-pipeline"
+    },
+    {
+      "slug": "openai-tts-jan-2027-shutdown-migration-pipeline",
+      "title": "OpenAI gpt-4o-mini-tts January 2027 Shutdown Migration Pipeline (Deepgram, Cartesia & Local)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/openai-tts-jan-2027-shutdown-migration-pipeline"
+    },
+    {
+      "slug": "photo-to-3d-glb-blender-web-viewer-pipeline",
+      "title": "Photo to 3D GLB, Blender Rig and Web Spin Viewer",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/photo-to-3d-glb-blender-web-viewer-pipeline"
+    },
+    {
+      "slug": "pixel-perfect-2d-game-sprite-sheet-and-atlas-pipeline",
+      "title": "Pixel-Perfect 2D Game Sprite Sheet & JSON Atlas Pipeline ($0.20–$0.40)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/pixel-perfect-2d-game-sprite-sheet-and-atlas-pipeline"
+    },
+    {
+      "slug": "print-ready-book-cover-and-spine-wrap-pipeline",
+      "title": "Print-Ready Book Cover & Exact KDP Spine Wrap Pipeline (300 DPI)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/print-ready-book-cover-and-spine-wrap-pipeline"
+    },
+    {
+      "slug": "product-cutout-to-iclight-v2-relit-hero-compositing-pipeline",
+      "title": "Product Cutout to IC-Light V2 Relit Hero Compositing Pipeline ($0.20 / Hero)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/product-cutout-to-iclight-v2-relit-hero-compositing-pipeline"
+    },
+    {
+      "slug": "raw-podcast-audio-isolation-to-acx-and-rss-master-pipeline",
+      "title": "Raw Podcast & Field Interview Audio Isolation to ACX / RSS Master Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/raw-podcast-audio-isolation-to-acx-and-rss-master-pipeline"
+    },
+    {
+      "slug": "phone-footage-relight-and-set-extension-v2v-pipeline",
+      "title": "Relight Phone Footage & Swap Sets With Video-to-Video (Runway Aleph 2.0)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/phone-footage-relight-and-set-extension-v2v-pipeline"
+    },
+    {
+      "slug": "saas-product-launch-demo-video-pipeline",
+      "title": "SaaS Product Launch Video with Figma and Remotion",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/saas-product-launch-demo-video-pipeline"
+    },
+    {
+      "slug": "sam-audio-location-dialogue-rescue-and-dereverb-pipeline",
+      "title": "SAM Audio Location Dialogue Rescue & 85/15 BS-Roformer De-Reverb Pipeline ($0)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/sam-audio-location-dialogue-rescue-and-dereverb-pipeline"
+    },
+    {
+      "slug": "script-to-dialogue-spot",
+      "title": "Script-to-30s Dialogue Commercial Pipeline (Gemini Omni + FFmpeg)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/script-to-dialogue-spot"
+    },
+    {
+      "slug": "seamless-pbr-material-pack-and-orm-channel-packing-pipeline",
+      "title": "Seamless PBR Material Pack & ORM Channel Packing Pipeline ($0.08)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/seamless-pbr-material-pack-and-orm-channel-packing-pipeline"
+    },
+    {
+      "slug": "silent-video-to-voiced-spot-pipeline",
+      "title": "Silent AI Video to Voiced Spot with ElevenLabs & FFmpeg Mix",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/silent-video-to-voiced-spot-pipeline"
+    },
+    {
+      "slug": "single-camera-video-to-clean-blender-fbx-mocap-cleanup-pipeline",
+      "title": "Single-Camera Video to Clean Blender FBX MoCap Pipeline (De-Jitter & Floor Pin)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/single-camera-video-to-clean-blender-fbx-mocap-cleanup-pipeline"
+    },
+    {
+      "slug": "static-svg-logo-to-animated-brand-sting-and-transparent-overlay-pipeline",
+      "title": "Static SVG Logo to Animated Brand Sting & Transparent Alpha Overlay",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/static-svg-logo-to-animated-brand-sting-and-transparent-overlay-pipeline"
+    },
+    {
+      "slug": "synced-video-to-audio-foley-replacement-pipeline",
+      "title": "Synced Video-to-Audio Foley Replacement Pipeline ($0.11 / 5s Commercial)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/synced-video-to-audio-foley-replacement-pipeline"
+    },
+    {
+      "slug": "talking-head-explainer-and-lip-sync-dub-pipeline",
+      "title": "Talking-Head Explainer & Lip-Sync Voice Swap (Kokoro / ElevenLabs + Sync 2.0)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/talking-head-explainer-and-lip-sync-dub-pipeline"
+    },
+    {
+      "slug": "podcast-and-youtube-clip-repurposing-pipeline",
+      "title": "Turn 1 Long-Form Podcast Into 10 Safe-Zone 9:16 Reels",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/podcast-and-youtube-clip-repurposing-pipeline"
+    },
+    {
+      "slug": "phone-photo-to-product-shot",
+      "title": "Turn a Phone Photo Into a Clean Product Shot (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/phone-photo-to-product-shot"
+    },
+    {
+      "slug": "ai-video-720p-to-4k-upscale-and-60fps-delivery-pipeline",
+      "title": "Upscale 720p AI Video to Clean 4K 24fps or 60fps Delivery",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/ai-video-720p-to-4k-upscale-and-60fps-delivery-pipeline"
+    },
+    {
+      "slug": "video-to-3d-gaussian-splat-cleanup-and-sog-web-compression-pipeline",
+      "title": "Video to Clean 3D Gaussian Splat & 15× Web SOG/SPZ Compression Pipeline ($0)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/video-to-3d-gaussian-splat-cleanup-and-sog-web-compression-pipeline"
+    },
+    {
+      "slug": "video-to-pbr-16bit-exr-relighting-and-grain-restore-vfx-pipeline",
+      "title": "Video-to-PBR 16-Bit EXR Relighting & High-Frequency Grain Restore Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/video-to-pbr-16bit-exr-relighting-and-grain-restore-vfx-pipeline"
+    },
+    {
+      "slug": "vlm-json-judge-and-auto-retry-media-filter-pipeline",
+      "title": "VLM Structured-JSON Visual QC & Bounded Auto-Retry Pipeline ($0.25 / 1k)",
+      "setupType": "API / Coding Agent",
+      "url": "https://framesfield.com/workflows/vlm-json-judge-and-auto-retry-media-filter-pipeline"
+    },
+    {
+      "slug": "wan-video-lora-dataset-prep-and-cloud-training-pipeline",
+      "title": "Wan Video LoRA Dataset Prep & Cloud Training Pipeline ($5.00)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/wan-video-lora-dataset-prep-and-cloud-training-pipeline"
+    },
+    {
+      "slug": "webcam-performance-capture-to-animated-character-act-two-pipeline",
+      "title": "Webcam Performance Capture to Animated Character (Runway Act-Two + Chatterbox)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/webcam-performance-capture-to-animated-character-act-two-pipeline"
+    },
+    {
+      "slug": "first-ai-image",
+      "title": "Your First AI Image: From Blank Box to Saved Picture (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/first-ai-image"
+    },
+    {
+      "slug": "first-ai-video-shot",
+      "title": "Your First AI Video Shot: Still Image to 8-Second Clip (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/first-ai-video-shot"
+    },
+    {
+      "slug": "first-ai-voiceover",
+      "title": "Your First AI Voiceover: Script to 30-Second Narration (No Code)",
+      "setupType": "No Code (Web / App)",
+      "url": "https://framesfield.com/workflows/first-ai-voiceover"
+    },
+    {
+      "slug": "zero-cost-ffmpeg-batch-qc-and-contact-sheet-triage-pipeline",
+      "title": "Zero-Cost FFmpeg Batch QC & 2×2 Contact Sheet Triage Pipeline ($0)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/zero-cost-ffmpeg-batch-qc-and-contact-sheet-triage-pipeline"
+    },
+    {
+      "slug": "zero-cost-local-commercial-spot-qwen3-tts-and-ace-step-pipeline",
+      "title": "Zero-Cost Local Commercial Spot Pipeline (Qwen3-TTS + ACE-Step 1.5 + Sidechain)",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/zero-cost-local-commercial-spot-qwen3-tts-and-ace-step-pipeline"
+    },
+    {
+      "slug": "zoo-dev-kcl-text-to-cad-and-cli-slicer-fabrication-pipeline",
+      "title": "Zoo.dev KCL Hybrid Text-to-CAD & Automated CLI Slicer Fabrication Pipeline",
+      "setupType": "Light CLI / Copy-Paste Script",
+      "url": "https://framesfield.com/workflows/zoo-dev-kcl-text-to-cad-and-cli-slicer-fabrication-pipeline"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "3d-gaussian-splatting-virtual-production-and-splat-compression-guide",
+      "title": "3D Gaussian Splatting (3DGS) Studio Capture, Compression & Virtual Production Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/3d-gaussian-splatting-virtual-production-and-splat-compression-guide"
+    },
+    {
+      "slug": "ai-background-removal-matting-and-product-relighting-guide",
+      "title": "AI Background Removal, Alpha Matting & Product Relighting Guide (RMBG 2.0, BiRefNet & IC-Light V2)",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-background-removal-matting-and-product-relighting-guide"
+    },
+    {
+      "slug": "ai-book-covers-comics-and-editorial-story-art-guide",
+      "title": "AI Book Covers, Comics & Editorial Story Art Guide (300 DPI Spine & Panels)",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-book-covers-comics-and-editorial-story-art-guide"
+    },
+    {
+      "slug": "ai-image-and-brand-design-systems-guide",
+      "title": "AI Image Craft, Vector SVGs and Brand Design Systems",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-image-and-brand-design-systems-guide"
+    },
+    {
+      "slug": "ai-lip-sync-dubbing-and-multilingual-localization-guide",
+      "title": "AI Lip-Sync, Dubbing and Video Localization",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-lip-sync-dubbing-and-multilingual-localization-guide"
+    },
+    {
+      "slug": "model-prompt-syntax-and-quirks-handbook",
+      "title": "AI Model Prompt Syntax Cheat Sheet: Video, Image and 3D",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/model-prompt-syntax-and-quirks-handbook"
+    },
+    {
+      "slug": "ai-parametric-code-cad-mcp-and-watertight-3d-printing-guide",
+      "title": "AI Parametric Code-CAD, Closed-Loop MCP & Watertight 3D Printing Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-parametric-code-cad-mcp-and-watertight-3d-printing-guide"
+    },
+    {
+      "slug": "ai-pbr-game-textures-seamless-materials-and-2d-sprite-sheets-guide",
+      "title": "AI PBR Game Textures, Seamless Materials & 2D Sprite Sheets Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-pbr-game-textures-seamless-materials-and-2d-sprite-sheets-guide"
+    },
+    {
+      "slug": "ai-performance-capture-avatars-and-expressive-character-acting-guide",
+      "title": "AI Performance Capture, Character Acting & Expressive Voice Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-performance-capture-avatars-and-expressive-character-acting-guide"
+    },
+    {
+      "slug": "ai-print-packaging-and-cmyk-production-guide",
+      "title": "AI Print Design, 300 DPI and CMYK Production",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-print-packaging-and-cmyk-production-guide"
+    },
+    {
+      "slug": "ai-product-photography-and-ecommerce-conversion-guide",
+      "title": "AI Product Photography, Packaging and E-Commerce Visual Systems Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-product-photography-and-ecommerce-conversion-guide"
+    },
+    {
+      "slug": "ai-video-object-removal-inpainting-and-3d-rigging-guide",
+      "title": "AI Video Object Removal, Inpainting & 3D Game Rigging Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-video-object-removal-inpainting-and-3d-rigging-guide"
+    },
+    {
+      "slug": "ai-video-post-production-color-and-motion-guide",
+      "title": "AI Video Post-Production: Grading, VFX and Motion",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-video-post-production-color-and-motion-guide"
+    },
+    {
+      "slug": "ai-video-storyboarding-directing-and-multi-shot-editing-guide",
+      "title": "AI Video Storyboarding and Multi-Shot Editing",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-video-storyboarding-directing-and-multi-shot-editing-guide"
+    },
+    {
+      "slug": "ai-video-to-audio-synced-foley-and-multi-bus-sound-design-guide",
+      "title": "AI Video-to-Audio Synced Foley & 4-Bus Post-Sound Engineering Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-video-to-audio-synced-foley-and-multi-bus-sound-design-guide"
+    },
+    {
+      "slug": "ai-video-to-pbr-relighting-exr-passes-and-sam3-vfx-compositing-guide",
+      "title": "AI Video-to-PBR 16-Bit EXR Relighting & SAM 3.1 Concept VFX Compositing Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-video-to-pbr-relighting-exr-passes-and-sam3-vfx-compositing-guide"
+    },
+    {
+      "slug": "archival-vhs-film-restoration-and-aces-color-roundtripping-guide",
+      "title": "Archival VHS/Film Restoration & DaVinci ACES Color Round-Trip Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/archival-vhs-film-restoration-and-aces-color-roundtripping-guide"
+    },
+    {
+      "slug": "camera-and-lighting-lexicon",
+      "title": "Camera Language, Motivated Lighting & Editing Pacing for AI Video",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/camera-and-lighting-lexicon"
+    },
+    {
+      "slug": "consistent-characters-and-brand-assets-guide",
+      "title": "Consistent Characters, Product Placement & Brand Assets in AI Video",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/consistent-characters-and-brand-assets-guide"
+    },
+    {
+      "slug": "custom-flux-lora-training-for-brand-styles-and-characters-guide",
+      "title": "Custom FLUX LoRA Training for Brand Styles, Mascots & Products",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/custom-flux-lora-training-for-brand-styles-and-characters-guide"
+    },
+    {
+      "slug": "custom-video-lora-training-wan-2-2-and-ltx-2-guide",
+      "title": "Custom Video LoRA Training Guide: Wan 2.2 High/Low Noise & LTX-2",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/custom-video-lora-training-wan-2-2-and-ltx-2-guide"
+    },
+    {
+      "slug": "greybox-to-final-ai-rendering-controlnet-depth-and-canny-guide",
+      "title": "Greybox-to-Final AI Rendering: Depth Maps, Canny & ControlNet Guide",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/greybox-to-final-ai-rendering-controlnet-depth-and-canny-guide"
+    },
+    {
+      "slug": "promptable-audio-surgery-sam-audio-and-bs-roformer-stems-guide",
+      "title": "Promptable Audio Surgery & SOTA Stem Separation Guide (SAM Audio & BS-Roformer)",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/promptable-audio-surgery-sam-audio-and-bs-roformer-stems-guide"
+    },
+    {
+      "slug": "ai-single-camera-mocap-and-universal-3d-rigging-unirig-guide",
+      "title": "Single-Camera AI MoCap & Universal 3D Auto-Rigging Guide (UniRig & Plask Motion)",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/ai-single-camera-mocap-and-universal-3d-rigging-unirig-guide"
+    },
+    {
+      "slug": "layered-svg-alpha-rgba-and-ai-to-figma-design-guide",
+      "title": "The Layered SVG, Alpha RGBA & AI-to-Figma Design Pipeline Guide (2027)",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/layered-svg-alpha-rgba-and-ai-to-figma-design-guide"
+    },
+    {
+      "slug": "video-to-video-editing-relighting-and-motion-transfer-guide",
+      "title": "Video-to-Video Editing, Relighting & Motion Transfer Guide (V2V vs. I2V)",
+      "category": "Creative Craft",
+      "url": "https://framesfield.com/guides/video-to-video-editing-relighting-and-motion-transfer-guide"
+    },
+    {
+      "slug": "ai-credits-subscriptions-and-pay-per-use-explained",
+      "title": "AI Credits, Subscriptions and Pay-Per-Use Pricing Explained",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/ai-credits-subscriptions-and-pay-per-use-explained"
+    },
+    {
+      "slug": "ai-video-audio-dialogue-and-sound-design",
+      "title": "Audio, Dialogue, Lip-Sync & Sound Design for AI Video",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/ai-video-audio-dialogue-and-sound-design"
+    },
+    {
+      "slug": "creative-ai-agents-mcp-and-skills-architecture-guide",
+      "title": "Creative AI Agents, MCP and SKILL.md Systems",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/creative-ai-agents-mcp-and-skills-architecture-guide"
+    },
+    {
+      "slug": "do-you-need-a-powerful-computer-for-ai-video",
+      "title": "Do You Need a Powerful Computer for AI Video and Images?",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/do-you-need-a-powerful-computer-for-ai-video"
+    },
+    {
+      "slug": "free-ai-image-and-video-generators-what-free-plans-give",
+      "title": "Free AI Image and Video Generators: What Free Plans Really Give",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/free-ai-image-and-video-generators-what-free-plans-give"
+    },
+    {
+      "slug": "how-to-write-your-first-ai-prompt",
+      "title": "How to Write Your First AI Prompt for Images and Video",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/how-to-write-your-first-ai-prompt"
+    },
+    {
+      "slug": "beginners-guide-to-ai-image-generation",
+      "title": "The Complete Beginner's Guide to AI Image Generation",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/beginners-guide-to-ai-image-generation"
+    },
+    {
+      "slug": "beginners-guide-to-ai-video",
+      "title": "The Complete Beginner’s Guide to AI Video Production",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/beginners-guide-to-ai-video"
+    },
+    {
+      "slug": "why-your-ai-image-or-video-looks-wrong",
+      "title": "Why Your AI Image or Video Looks Wrong, and How to Fix It",
+      "category": "Getting Started",
+      "url": "https://framesfield.com/guides/why-your-ai-image-or-video-looks-wrong"
+    },
+    {
+      "slug": "ai-creative-copyright-licensing-and-client-disclosure-guide",
+      "title": "AI Creative Copyright, Commercial Licensing and Client Disclosure Guide",
+      "category": "Models & Licensing",
+      "url": "https://framesfield.com/guides/ai-creative-copyright-licensing-and-client-disclosure-guide"
+    },
+    {
+      "slug": "ai-music-stems-commercial-licensing-and-soundtracking-guide",
+      "title": "AI Music, Stems & Commercial Soundtracking Guide (Licensing, Pricing & Mix)",
+      "category": "Models & Licensing",
+      "url": "https://framesfield.com/guides/ai-music-stems-commercial-licensing-and-soundtracking-guide"
+    },
+    {
+      "slug": "local-open-weight-ai-image-and-editing-guide",
+      "title": "Open-Weight AI Image, Local Editing and 4K Stills",
+      "category": "Models & Licensing",
+      "url": "https://framesfield.com/guides/local-open-weight-ai-image-and-editing-guide"
+    },
+    {
+      "slug": "open-weight-local-ai-video-hardware-guide",
+      "title": "Running Open-Weight AI Video Locally: GPUs, VRAM & ComfyUI Setup",
+      "category": "Models & Licensing",
+      "url": "https://framesfield.com/guides/open-weight-local-ai-video-hardware-guide"
+    },
+    {
+      "slug": "q4-video-model-changelog-digest",
+      "title": "Visual AI Models, Commercial Rights & Provenance Guide (2025–2026)",
+      "category": "Models & Licensing",
+      "url": "https://framesfield.com/guides/q4-video-model-changelog-digest"
+    },
+    {
+      "slug": "agentic-davinci-resolve-and-comfyui-mcp-post-production-guide",
+      "title": "Agentic DaVinci Resolve & ComfyUI MCP Post-Production Guide (2026)",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/agentic-davinci-resolve-and-comfyui-mcp-post-production-guide"
+    },
+    {
+      "slug": "agentic-unreal-engine-5-and-ableton-live-mcp-studio-guide",
+      "title": "Agentic Unreal Engine 5 & Ableton Live MCP Studio Guide (2026)",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/agentic-unreal-engine-5-and-ableton-live-mcp-studio-guide"
+    },
+    {
+      "slug": "ai-3d-product-design-and-web-pipeline-guide",
+      "title": "AI 3D Product Design: GLB, Blender and Web Viewers",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/ai-3d-product-design-and-web-pipeline-guide"
+    },
+    {
+      "slug": "ai-agency-client-workflows-pricing-and-qa-guide",
+      "title": "AI Creative Agency Pricing, Workflows and QA",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/ai-agency-client-workflows-pricing-and-qa-guide"
+    },
+    {
+      "slug": "design-to-code-ai-engineering-guide",
+      "title": "AI Design-to-Code: Figma MCP, Tokens and Visual QA",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/design-to-code-ai-engineering-guide"
+    },
+    {
+      "slug": "ai-podcast-cleanup-audiobooks-and-acx-mastering-guide",
+      "title": "AI Podcast Production, Audio Isolation & ACX Audiobook Mastering Guide",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/ai-podcast-cleanup-audiobooks-and-acx-mastering-guide"
+    },
+    {
+      "slug": "hosted-api-vs-open-weight-economics",
+      "title": "AI Video & Image Economics: Real Budgets, Take Ratios & GPU Break-Even",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/hosted-api-vs-open-weight-economics"
+    },
+    {
+      "slug": "ai-video-upscaling-restoration-and-frame-interpolation-guide",
+      "title": "AI Video Upscaling, Restoration & 60fps Delivery Guide (720p to 4K Economics)",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/ai-video-upscaling-restoration-and-frame-interpolation-guide"
+    },
+    {
+      "slug": "ai-virtual-try-on-and-fashion-ecommerce-catalog-guide",
+      "title": "AI Virtual Try-On & Fashion E-Commerce Catalog Guide (SKU Math, Fidelity & QA)",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/ai-virtual-try-on-and-fashion-ecommerce-catalog-guide"
+    },
+    {
+      "slug": "automated-ai-media-qc-gates-vlm-judges-and-batch-filtering-guide",
+      "title": "Automated AI Media QC Gates, VLM Judges & Batch Filtering Guide",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/automated-ai-media-qc-gates-vlm-judges-and-batch-filtering-guide"
+    },
+    {
+      "slug": "programmatic-ai-video-and-dynamic-ad-automation-guide",
+      "title": "Programmatic AI Video and Ad Automation",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/programmatic-ai-video-and-dynamic-ad-automation-guide"
+    },
+    {
+      "slug": "local-open-weight-creative-ai-studio-playbook-2026-guide",
+      "title": "The Local Open-Weight Creative AI Studio Playbook (8 GB–24 GB VRAM · Dec 2026)",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/local-open-weight-creative-ai-studio-playbook-2026-guide"
+    },
+    {
+      "slug": "short-form-ai-video-production-system",
+      "title": "Vertical AI Video Systems: Reels, Shorts & TikTok Batch Workflows",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/short-form-ai-video-production-system"
+    },
+    {
+      "slug": "local-open-weight-music-and-voice-studio-ace-step-and-qwen3-tts-guide",
+      "title": "Zero-Subscription Local AI Music & Voice Studio Guide (ACE-Step 1.5 & Qwen3-TTS)",
+      "category": "Pipeline Economics",
+      "url": "https://framesfield.com/guides/local-open-weight-music-and-voice-studio-ace-step-and-qwen3-tts-guide"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "shot-director",
+      "title": "Cinema Shot, Lighting & 4-Beat Storyboard Lab",
+      "category": "Optical & Storyboard Lab",
+      "url": "https://framesfield.com/tools/shot-director"
+    },
+    {
+      "slug": "video-cost-calculator",
+      "title": "AI Video Project Cost Calculator",
+      "category": "Video Budgeting",
+      "url": "https://framesfield.com/tools/video-cost-calculator"
+    },
+    {
+      "slug": "vram-calculator",
+      "title": "GPU & VRAM Open-Weight Fit Checker",
+      "category": "Local Hardware",
+      "url": "https://framesfield.com/tools/vram-calculator"
+    },
+    {
+      "slug": "print-dpi-calculator",
+      "title": "300 DPI Print Bleed & ComfyUI Canvas Calculator",
+      "category": "Print & ComfyUI Math",
+      "url": "https://framesfield.com/tools/print-dpi-calculator"
+    },
+    {
+      "slug": "safe-zone-checker",
+      "title": "9:16 Safe-Zone & 240px YouTube Squint Checker",
+      "category": "Social & Thumbnail QA",
+      "url": "https://framesfield.com/tools/safe-zone-checker"
+    },
+    {
+      "slug": "book-cover-spine-calculator",
+      "title": "Book Cover Spine, Bleed & 300 DPI Wrap Calculator",
+      "category": "KDP & Print Pre-Press",
+      "url": "https://framesfield.com/tools/book-cover-spine-calculator"
+    },
+    {
+      "slug": "audio-and-dubbing-cost-calculator",
+      "title": "AI Audio, Podcast & Multilingual Dubbing Cost Calculator",
+      "category": "Audio & Dubbing Ledger",
+      "url": "https://framesfield.com/tools/audio-and-dubbing-cost-calculator"
+    },
+    {
+      "slug": "ffmpeg-command-builder",
+      "title": "FFmpeg Studio Command & Mastering Builder",
+      "category": "FFmpeg & Mastering",
+      "url": "https://framesfield.com/tools/ffmpeg-command-builder"
+    },
+    {
+      "slug": "license-checker",
+      "title": "Commercial AI License & NDA Clearance Checker",
+      "category": "Compliance & Licensing",
+      "url": "https://framesfield.com/tools/license-checker"
+    },
+    {
+      "slug": "image-and-svg-cost-calculator",
+      "title": "AI Image, Layered SVG & 8K Batch Cost Calculator",
+      "category": "Image & SVG Budgeting",
+      "url": "https://framesfield.com/tools/image-and-svg-cost-calculator"
+    },
+    {
+      "slug": "model-finder",
+      "title": "AI Creative Model Finder & Shortlist Engine",
+      "category": "Model Selection",
+      "url": "https://framesfield.com/tools/model-finder"
+    },
+    {
+      "slug": "prompt-linter",
+      "title": "AI Video & Image Prompt Linter & Optical Rewriter",
+      "category": "Optical Prompt QA",
+      "url": "https://framesfield.com/tools/prompt-linter"
+    },
+    {
+      "slug": "quote-builder",
+      "title": "AI Agency Quote & Commercial License Pack Builder",
+      "category": "Agency Scoping & NDA",
+      "url": "https://framesfield.com/tools/quote-builder"
+    }
+  ]
+}

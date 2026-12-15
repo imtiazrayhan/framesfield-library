@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "davinci-resolve": {
+      "command": "/abs/path/to/davinci-resolve-mcp/.venv/bin/python",
+      "args": ["/abs/path/to/davinci-resolve-mcp/src/resolve_mcp_server.py"],
+      "env": {
+        "RESOLVE_SCRIPT_API": "/Library/Application Support/Blackmagic Design/DaVinci Resolve/Developer/Scripting",
+        "RESOLVE_SCRIPT_LIB": "/Applications/DaVinci Resolve/DaVinci Resolve.app/Contents/Libraries/Fusion/fusionscript.so"
+      }
+    }
+  }
+}

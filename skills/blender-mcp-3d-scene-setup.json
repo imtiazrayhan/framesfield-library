@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blender-mcp": {
+      "command": "uvx",
+      "args": ["mcp-for-blender"]
+    }
+  }
+}

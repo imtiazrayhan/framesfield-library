@@ -1,0 +1,75 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "ace_music_v1_flash_int8_convrot.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "AceMusicFlashGenerateABC",
+    "inputs": {
+      "clip": ["1", 1],
+      "caption": "Minimalist modern commercial underscore, warm felt piano, muted cello pulse, soft brushed percussion, 108 BPM, 4/4, D minor, strictly instrumental with uncluttered 1-4 kHz midrange leaving space for spoken voiceover, clean dry studio mix, crisp stereo imaging, natural resolved ending.",
+      "lyrics": "[Instrumental]",
+      "duration": 60.0,
+      "seed": 20261214,
+      "max_abc_tokens": 8192,
+      "loop_depth": 2
+    }
+  },
+  "3": {
+    "class_type": "TextEncodeAceMusicFlash",
+    "inputs": {
+      "clip": ["1", 1],
+      "caption": "Minimalist modern commercial underscore, warm felt piano, muted cello pulse, soft brushed percussion, 108 BPM, 4/4, D minor, strictly instrumental with uncluttered 1-4 kHz midrange leaving space for spoken voiceover, clean dry studio mix, crisp stereo imaging, natural resolved ending.",
+      "lyrics": "[Instrumental]",
+      "duration": 60.0,
+      "seed": 20261214,
+      "use_abc": false,
+      "abc": ["2", 0],
+      "loop_depth": 2
+    }
+  },
+  "4": {
+    "class_type": "EmptyAceMusicFlashLatentAudio",
+    "inputs": {
+      "seconds": ["3", 1],
+      "batch_size": 1
+    }
+  },
+  "5": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": ["3", 0]
+    }
+  },
+  "6": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": ["1", 0],
+      "positive": ["3", 0],
+      "negative": ["5", 0],
+      "latent_image": ["4", 0],
+      "seed": 20261214,
+      "steps": 15,
+      "cfg": 1.0,
+      "sampler_name": "ab3",
+      "scheduler": "simple",
+      "denoise": 1.0
+    }
+  },
+  "7": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": ["6", 0],
+      "vae": ["1", 2]
+    }
+  },
+  "8": {
+    "class_type": "SaveAudio",
+    "inputs": {
+      "audio": ["7", 0],
+      "filename_prefix": "audio/ace_music_v1_flash_48k"
+    }
+  }
+}
